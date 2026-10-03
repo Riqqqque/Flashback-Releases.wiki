@@ -14,7 +14,7 @@ Thumbnails are made in memory. Flashback doesn't write preview images or sidecar
 
 Each capture shows when it was recorded. Dates include the year for captures from another year, and times follow the 12- or 24-hour clock from your Windows regional format. A capture you copied or moved keeps the date it was recorded, and times follow a time zone change without restarting Flashback.
 
-A clip saved with the [[input overlay|Overlays]] turned on is marked **EDITABLE OVERLAY** (or **EDITABLE**), which means the overlay can still be added or removed when you export it.
+A clip saved with the [[input overlay|Overlays]] turned on is marked **EDITABLE OVERLAY** (or **EDITABLE**), which means the overlay can still be added or removed when you export it. A capture with a copy on [[Flashback Cloud|Flashback-Cloud]] shows an uploaded badge, and its tags show on its card.
 
 ## Choose a view
 

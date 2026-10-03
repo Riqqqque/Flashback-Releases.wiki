@@ -16,7 +16,7 @@ Flashback Cloud has **no passwords**. You sign in through **Discord**, or **Goog
 
 Before you sign in for the first time, Flashback asks for your **date of birth**.
 
-- You must be **13 or older** to create a Cloud account.
+- You must be **13 or older** to create a Cloud account. Accounts made before 0.8 are asked for a date of birth once.
 - Your date of birth is used only to check eligibility and to set an **age band**: 13 to 17, or 18 and over. **The date itself isn't stored**; only the age band and the fact that the check passed are kept. For ages 13 to 17, Cloud also keeps the year you turn 18 (never the full date), so a later age check can move you to 18 and over only once that's possible.
 - Accounts of people aged 13 to 17 have friends-only profiles, can't post clips publicly, and can't put links or contact details in their bios. If you're under the age of legal majority where you live, a parent or guardian must approve your use and any purchase.
 

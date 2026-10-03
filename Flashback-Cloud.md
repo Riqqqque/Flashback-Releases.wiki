@@ -28,14 +28,14 @@ Flashback 0.8.0 has a redesigned **Cloud** tab. It stays asleep until you open i
 
 **Signed out**, the tab explains Cloud and offers **Sign in**, which opens your browser. You must be 13 or older, and signing in asks you to accept the Terms and Privacy Policy. Nothing uploads automatically.
 
-**Signed in**, one scrolling page opens on a switcher with four sections, plus a status strip with your storage, clips, uploads and plan. Each usage figure has an (i) that explains how Cloud counts it.
+**Signed in**, one page that scrolls from anywhere opens on a section switcher, plus a status strip with your storage, clips, uploads and plan. Each usage figure has an (i) that explains how Cloud counts it. **My clips** and **Account** are always there; **Feed** and **Friends** join them once profiles and friends are open for you.
 
 | Section | Shortcut | What's there |
 |---|---|---|
 | **Feed** | Ctrl+1 | What your friends shared with friends or publicly in the last 30 days. Before you have a profile, a short card walks you through picking a @username, adding a friend and sharing a first clip. |
-| **My clips** | Ctrl+2 | Every Cloud clip and screenshot you own. Search by name, game or tag (`#tag`, `game:valorant`), filter by game, visibility, type and upload date, sort, and see removable filter chips with a result count. Show rows or a grid, or **Group by game**. Select several clips to change their visibility or delete them together, and use **Search friends' clips** to search what friends shared. |
+| **My clips** | Ctrl+2 | Every Cloud clip and screenshot you own, with your Library thumbnails. Search by name, game or tag (`#tag`, `game:valorant`), filter by game, visibility, type and upload date, sort, and see removable filter chips with a result count. Show rows or a grid, or **Group by game** to change every clip of one game at once. Select several clips to change their visibility or delete them together; Ctrl+A, Delete, F2, Enter, Esc and Shift-click work as you'd expect. **Search friends' clips** searches what friends shared. |
 | **Friends** | Ctrl+3 | Add a friend by @username, answer requests, see requests you sent, your friends, and the people you blocked. |
-| **Account** | Ctrl+4 | **Plan and usage**: your plan, **Manage billing**, the plans, and Storage, Cloud clips, Daily upload and Max file size. **Uploads**: the upload queue, then **Automatic and voice uploads**. **Your data**: **Export my data** and the legal pages. **Danger zone**: **Sign out** and **Delete Cloud account…** |
+| **Account** | Ctrl+4 | **Plan and usage**: your plan, **Manage billing**, the plans, and Storage, Cloud clips, Daily upload and Max file size. **Uploads**: the upload queue, then **Automatic and voice uploads**, whose changes save as you make them and never restart capture. **Your data**: **Export my data** and the legal pages. **Danger zone**: **Sign out** and **Delete Cloud account…** Billing, plans and Export stay available while an upload runs. |
 
 Your profile card has **Edit profile**, **View on web**, and a **...** menu with **Change picture**, **Collections** and **Copy profile link**. See [[Profiles and Friends|Profiles-and-Friends]].
 
