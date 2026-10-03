@@ -1,0 +1,1 @@
+Flashback for Windows 11 · [flashbk.gg](https://flashbk.gg) · [Discord](https://discord.gg/eutwRqvfrw) · [Support](https://flashbk.gg/support) · Docs describe Flashback 0.8.0. Live version, checksum and policies are on [flashbk.gg](https://flashbk.gg).
