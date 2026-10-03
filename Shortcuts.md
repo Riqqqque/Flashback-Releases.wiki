@@ -15,12 +15,14 @@ Flashback registers these with Windows' standard hotkey system (`RegisterHotKey`
 
 ## Change a shortcut
 
-1. Open **Settings > Storage & shortcuts**.
-2. Click the **Replay shortcut** or **Screenshot** box.
-3. Press the key or key combination you want.
+1. Open **Settings > Storage & shortcuts**. Each shortcut field shows its keys as keycaps, such as **Ctrl + Shift + F10**.
+2. Click the **Replay shortcut** or **Screenshot** field (or focus it and press **Enter**). It starts listening and shows the modifier keys you hold as you press them.
+3. Press the key or key combination you want. The field tells you if it needs **Apply** to take effect.
 4. Apply your settings.
 
-**Esc** cancels without changing anything. **Reset** puts the default back.
+**Esc** cancels without changing anything. The reset button beside each field puts the default back.
+
+While a field is listening, Flashback releases its own two shortcuts, so you can swap the replay and screenshot keys or set the screenshot keys in the replay field. If you click away to another window, such as a game, the field stops listening and your shortcuts work again straight away. **Print Screen** combinations can be set too; Windows reports that key when you let go of it.
 
 ### What you can use
 
@@ -34,7 +36,7 @@ Shift alone doesn't count, because Shift plus a letter is just typing. So **F9**
 
 ### Conflicts are caught before they bite
 
-Flashback checks the new shortcut with Windows before saving it. If Windows has reserved it, or another app already uses it, Flashback tells you and keeps your working shortcut, so you're never left with a shortcut that silently does nothing.
+Flashback checks the new shortcut with Windows before saving it. If Windows has reserved it, another app already uses it, or it's the other field's shortcut, Flashback explains the problem right in the field and keeps your working shortcut, so you're never left with a shortcut that silently does nothing.
 
 If a shortcut can't be registered when Flashback starts (for example another app grabbed it in the meantime), Flashback shows a **Flashback shortcut unavailable** notice. Pick a different shortcut, or close the app that's using it.
 
@@ -52,11 +54,12 @@ Right-click the Flashback icon near the Windows clock:
 |---|---|
 | Status line | Shows the buffer state, for example **Recording · Elden Ring** |
 | Voice status | Shows whether voice controls are listening |
+| **Open Flashback** | Opens the main window |
+| **Open clips folder** | Opens your clip folder in File Explorer |
 | **Save replay** | Saves a clip |
 | **Take screenshot** | Saves a screenshot |
 | **Pause buffer** / **Start buffer** | Stops or starts the replay buffer |
-| **Open Flashback** | Opens the main window |
-| **Open clips folder** | Opens your clip folder in File Explorer |
+| **Ghost Mode** | Turns [Ghost Mode](Ghost-Mode) on or off; checked while it's on |
 | **Quit** | Exits completely and stops recording |
 
 ## Keys inside the app

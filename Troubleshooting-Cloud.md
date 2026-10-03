@@ -2,11 +2,17 @@
 
 Fixes for signing in, uploads, links, previews and friends in Flashback Cloud. Your original clips on your PC are never changed by anything on this page.
 
+## The Cloud tab says Cloud isn't open
+
+Flashback Cloud opens from its server, separately from app releases. The label at the top of the Cloud tab says what's open right now: for example **Private preview** means new accounts and uploads aren't open yet, and **Uploads temporarily paused** means you can sign in but not upload for the moment. Nothing is wrong with your app, and your clips stay on your PC. Check back later; nothing needs reinstalling. If the label says Cloud **couldn't be checked**, use **Retry** and check your connection.
+
 ## I can't sign in
 
 - **Sign-in happens in your browser.** Choosing sign-in in the Cloud tab opens your default browser for Discord (or Google, where offered). After you approve, the browser hands you back to Flashback on your PC. If nothing happens, check that a browser window opened and finish there; a browser extension or firewall that blocks local connections can stop the handoff.
 - **Age check.** You're asked for your date of birth before sign-in. Flashback Cloud requires you to be **13 or older**. The date itself isn't stored, only whether you're eligible and your age band.
 - **On the web**, sign in at [flashbk.gg/account](https://flashbk.gg/account). The site needs one essential cookie, so allow cookies for flashbk.gg.
+- **"Your Cloud account is being deleted."** You asked to delete this account within the last seven days. Choose **Keep my account** to cancel the deletion, or **Start a new account** for an empty one. See [[Cloud account and data|Cloud-Account-and-Data#delete-your-cloud-account]].
+- **"This sign-in has started over too often."** Deleting and re-creating an account is limited. The message gives the date a new account becomes possible. A sign-in that was banned can't make a new account.
 
 ## My upload is paused or refused
 
@@ -27,9 +33,13 @@ With automatic uploads on, a paused queue gives you one tray notice a day rather
 - **Started under another Cloud account:** it resumes after you sign in to that account.
 - **Saved by 0.7.40 or earlier:** it can't be resumed after updating. Discard it and upload again from your original, which was never changed.
 
+## "Try again tomorrow"
+
+Cloud has generous daily limits per account on changing who can see clips, making new links, downloading your data, changing your profile or picture, and sending reports. If you see "Try again tomorrow", you've reached one of them for today. Nothing you already have was changed, and the limit resets the next day. See [[Reporting and safety|Reporting-and-Safety#limits-that-keep-cloud-fair]].
+
 ## The upload finished but there's no link
 
-From 0.8.0, new uploads start as **Only me**, which has no shareable link. That's on purpose. To share it, choose **Create link** on the clip: it switches the clip to **Anyone with the link** and copies the link. Or set a default audience for new uploads in the Cloud tab's upload settings.
+From 0.8.0, new uploads start as **Only me**, which has no shareable link. That's on purpose. To share it, choose **Create link** on the clip: it switches the clip to **Anyone with the link** and copies the link. Or set **Who sees new uploads** under **Automatic and voice uploads** in the Cloud tab's **Account** section.
 
 ## The link doesn't preview in Discord
 
@@ -45,6 +55,12 @@ From 0.8.0, new uploads start as **Only me**, which has no shareable link. That'
 3. **Check the feed window.** The feed shows friends' clips from the last 30 days.
 4. **Check the region.** Profiles and friends are open in the United States for now.
 5. **Teen accounts.** Accounts of people aged 13 to 17 always have friends-only profiles and can't post clips publicly.
+
+## A profile link doesn't open
+
+- `flashbk.gg/<username>` leads to `flashbk.gg/u/<username>` only while profiles are open. Otherwise it's an ordinary missing page.
+- An old @username never points to the new one, by design. Ask your friend for their current @username.
+- A profile shows its picture, name and clips only to the people its owner chose (friends by default). Everyone else sees just the @username and **Add friend**.
 
 ## Profiles or friends aren't available
 
@@ -69,7 +85,9 @@ Plans are sold through Link, Stripe's checkout. For card, receipt or refund ques
 
 ## Deleting your Cloud account
 
-You can delete your Cloud account in the app or at [flashbk.gg/account](https://flashbk.gg/account). It cancels any plan, turns off sharing immediately and normally removes active content within seven days. Your clips on your PC stay. See [[Cloud account and data|Cloud-Account-and-Data]].
+You can delete your Cloud account in the app or at [flashbk.gg/account](https://flashbk.gg/account). It cancels any plan and takes your clips off the web straight away, then deletes everything after seven days. Changed your mind? Sign in again within those seven days and choose **Keep my account**: your clips and profile come back, though a cancelled plan stays cancelled. Your clips on your PC are never touched. See [[Cloud account and data|Cloud-Account-and-Data#delete-your-cloud-account]].
+
+On the web, deleting asks you to confirm it's you unless you signed in within the last few minutes. If the app says the deletion details expired, close the window and open it again.
 
 ---
 

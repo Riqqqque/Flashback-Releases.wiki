@@ -18,7 +18,7 @@ Without Flashback Cloud, Flashback **does not upload** your recordings, screensh
 |---|---|---|---|
 | **Update check** | Once when you open the Flashback window, when you press **Check for updates**, or when it downloads an update you approved. Never while running only in the tray; never downloads without a click. | A request for the signed release information on flashbk.gg | Updates are never forced; nothing downloads unless you click |
 | **Anonymous active status** (on by default) | When the app starts, then about every ten minutes while it runs | A random token that changes every day. No clip, game name, hardware, account, setting or feature history. | **Settings > Privacy & integrations** > turn off **Share anonymous active status** |
-| **Discord status** (on by default) | While Discord is running on your PC | Your replay status (such as "Instant replay ready" and how long it's been running) with two links to the Flashback website, passed to the Discord app on your PC. **Never your game**, clips or settings. | Turn it off in Settings, or use Ghost Mode |
+| **Discord status** (on by default) | While Discord is running on your PC | Your replay status (such as "Instant replay ready" and how long it's been running) with **Get Flashback** and **Why Flashback** links to the Flashback website, passed to the Discord app on your PC. Discord shows it to people who can see your Discord activity. **Never your game**, clips or settings. | Turn it off in Settings, or use Ghost Mode |
 | **Cloud tab** | Only when you open it | A check whether Cloud is open. If you're signed in, your account, plan and clips. | Don't open the Cloud tab |
 | **Uploads** | Only for clips you choose, or games you picked for automatic upload | The clip or screenshot you chose | Don't upload; automatic and voice uploads are off by default |
 
@@ -44,7 +44,8 @@ This setting powers an approximate count of devices running Flashback in the las
 |---|---|
 | **Voice controls** (off by default) | Opens only the microphone you selected and runs a small keyword model locally. Game audio, Discord, videos, browser audio and desktop sound are never fed to it. Speech is processed in memory and never stored, uploaded, or written to logs. |
 | **Input overlay** (off by default) | Uses Windows Raw Input only while enabled, and keeps a bounded list of the selected keys and mouse buttons in memory. A saved clip's matching timeline goes into private local metadata, never into the video itself, never into diagnostics, and is never uploaded. No input injection, no low-level hooks. |
-| **Add editable audio tracks** (off by default) | Writes temporary WAV files only inside the private replay buffer folder, cleaned up along with the buffer. Discord copies and Cloud uploads use only the normal mixed track. |
+| **Add editable audio tracks** (on by default) | Writes temporary WAV files only inside the private replay buffer folder, cleaned up along with the buffer. Discord copies and Cloud uploads use only the Flashback mix. |
+| **Microphone continuity** | Counts the dropouts your microphone and Windows report while recording, to warn you and for a clip's Capture health. Only the counts are kept, with each clip's local metadata; no audio. |
 | **Capture health and storage Review** | Run only when you open them, read local files only, and never upload anything. Review never deletes a file by itself. |
 
 Two honest notes:
@@ -90,19 +91,19 @@ More on reading and sharing logs is on [[Diagnostics and Logs|Diagnostics-and-Lo
 
 Cloud is optional. When you use it:
 
-- **You sign in** with Discord, or Google where offered. Your date of birth is used for the age check and isn't stored; only an age band is kept.
+- **You sign in** with Discord, or Google where offered. Your date of birth is used for the age check and isn't stored; only an age band is kept, plus the year you turn 18 if you're 13 to 17.
 - **Only what you choose is uploaded.** New uploads start as Only me. Screenshots have hidden details (text notes, EXIF and XMP camera and location data, timestamps) removed before upload.
 - **Only me and Friends clips** are kept off the public media host and served only through expiring links checked for each viewer.
 - **Payments** go through Link (Stripe). Flashback never receives your full card number.
 - **Your IP address** is turned into a secret-keyed rotating value for rate limits and view counts instead of being stored raw. Operational logs are normally kept no more than 30 days.
 - **The website** uses one essential session cookie, plus a 10-minute cookie while you sign in, and no analytics or advertising cookies.
 - **Uploaded content isn't used** to train AI models or to target ads.
-- **You can download your data, sign out everywhere, or delete your account** at any time.
+- **You can download your data, sign out everywhere, or delete your account** at any time. Deleting takes your clips off the web at once and deletes them after seven days unless you sign in and keep the account. A safety record (a one-way code made from your sign-in, never your name or clips) is kept for a year so deleting can't undo bans or blocks.
 
 Exactly what Cloud stores, and for how long, is on [[Cloud Account and Data|Cloud-Account-and-Data]].
 
 ## Ghost Mode
 
-Ghost Mode hides Flashback's window, mutes its sounds and notifications, and turns off its Discord status while the replay buffer keeps running. A quiet tray icon stays so you can reopen or quit. Flashback can't control activity you set up manually inside Discord itself.
+Ghost Mode keeps Flashback's window closed at launch, mutes its sounds and notifications, and turns off its Discord status while the replay buffer keeps running. The tray icon stays so you can reopen Flashback, turn Ghost Mode off or quit. Flashback can't control activity you set up manually inside Discord itself.
 
 Related pages: [[Security]] · [[Cloud Account and Data|Cloud-Account-and-Data]] · [[Diagnostics and Logs|Diagnostics-and-Logs]] · [[Sharing and Visibility|Sharing-and-Visibility]]

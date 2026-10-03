@@ -15,9 +15,12 @@ If you've found a security vulnerability rather than abusive content, see [[Secu
 | **Anonymous reactions** | Nobody, including the clip's owner, sees who reacted. You can turn reactions off. |
 | **Link clips are anonymous** | A clip shared by link doesn't show who uploaded it unless you turn that on. |
 | **Renames really rename** | An old @username never points to your new one. |
+| **Profile links can't pose as Flashback** | Names the website uses, official-sounding names and file-like names can't be usernames, so `flashbk.gg/<username>` never looks like a Flashback page. |
+| **Honest titles** | Clip titles and game names drop invisible text-direction characters, so a link preview can't read differently from what's stored. |
 | **No comments or DMs** | There is no channel for strangers to message you. |
 | **Not indexed** | Profile and clip pages ask search engines not to index them, and there is no public directory. |
 | **Extra limits for ages 13 to 17** | Friends-only profiles, no public clips, no links or contact details in bios. |
+| **Deleting can't undo safety actions** | A new account made with the same sign-in keeps the old one's bans, moderation limits and the blocks against it. See [Cloud Account and Data](Cloud-Account-and-Data#starting-over). |
 
 ## Report something
 
@@ -67,6 +70,21 @@ Unblock any time from **Show people you blocked** in the app, or the Blocked lis
 
 What a block can't do: a link you shared as **Anyone with the link**, or a profile you set to **Everyone**, can still be opened by anyone who is signed out. Keep sensitive clips at **Only me** or **Friends** and leave your profile at the default **Friends**, and a blocked person who signs out sees nothing.
 
+## Limits that keep Cloud fair
+
+Flashback Cloud has daily limits per account on the actions that could be used to flood or game the service. They're set well above what normal use needs, so most people never meet them:
+
+- changing who can see clips (each clip changed counts once; renaming never counts),
+- making new links,
+- downloading your data,
+- changing your profile and your picture,
+- sending reports (for urgent safety issues, email support@flashbk.gg),
+- how many signed-in views of one clip are counted in a day (the page still opens; the count just stops rising).
+
+Sign-in, forms and other requests from one connection are also rate limited. Past a limit you see a plain message such as "Try again tomorrow", and nothing you already have is changed. Deleting an account and starting over with the same sign-in is limited too; Flashback shows the date a new account becomes possible.
+
+The limits are reviewed over time and can change.
+
 ## What's not allowed
 
 The [Acceptable Use Policy](https://flashbk.gg/acceptable-use) is the full rulebook. In short, don't use Flashback Cloud to:
@@ -88,7 +106,7 @@ Apparent child sexual abuse material is removed and reported to the National Cen
 Flashback reviews reports and considers context, severity, repetition and legal obligations. Depending on what it finds, Flashback may:
 
 - restrict a clip so only its owner can see it,
-- hide a profile,
+- hide a profile (a hidden profile can't send or accept friend requests or react until it's restored),
 - reset a name, bio or picture, or retire a username,
 - lock profile edits for a period,
 - suspend or ban an account,

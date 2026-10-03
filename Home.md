@@ -20,7 +20,23 @@ This repository hosts Flashback's official installers, their SHA-256 checksums a
 |---|---|---|
 | **Private** | Recording, screenshots, editing and your library work without an account. Nothing leaves your PC unless you upload it. | The app carries no third-party ad or analytics code, never reads game memory, and never sends your voice or crash reports anywhere by itself. |
 | **Light** | Capture and encoding run on your graphics card's hardware encoder, in a separate process, with every other tool asleep until you open it. | In the published Cyberpunk 2077 test, Flashback cost 5.9% average FPS; NVIDIA ShadowPlay cost 28.4% and Medal 27.0%. Details are [below](#the-numbers). |
-| **Simple** | One key saves the moment. Press **Ctrl+Shift+F10** and the last 30 seconds save as an MP4 in a folder named after the game. | One setup file, installed for your Windows user. No administrator access, no extraction, no separate runtime to install. |
+| **Simple** | One key saves the moment. Press **Ctrl+Shift+F10** and the last 30 seconds save as an MP4 in a folder named after the game. | One setup file of about 105 MB, installed for your Windows user. No administrator access, no extraction, no Visual C++ or other runtime to install. |
+
+---
+
+## New in 0.8.0
+
+- **Editable audio tracks for everyone.** Clips carry a **Flashback mix** every player plays, plus a **Game and desktop** track and, with your mic on, a **Microphone** track. On by default, no microphone needed. See [[Audio]].
+- **Choose what's recorded.** **Record audio from** picks one speaker or headset instead of the Windows default, and switching the default device mid-session keeps your replay. See [[Audio|Audio#choose-the-output-device]].
+- **Clean microphone audio.** The static on voice in clips from 0.7.22 to 0.7.41 is fixed, and Flashback warns you when your microphone itself keeps dropping audio, with a **Microphone continuity** line in Capture health. See [[Troubleshooting Audio|Troubleshooting-Audio#my-microphone-drops-out-or-crackles]].
+- **Profiles for any game or app**, with their own quality, replay length, audio and pointer, listed in Settings. See [[Per-Game Profiles|Per-Game-Profiles]].
+- **Name presets and folder layouts** with a live preview of the exact file name and folder. See [[Naming and Organization|Naming-and-Organization]].
+- **The Editor opens clips from your library**, and **Montage** joins 2 to 20 clips through the same picker. See [[Editor and Montage|Editor-and-Montage]].
+- **A redesigned Cloud tab** with Feed, My clips, Friends and Account, profile links at `flashbk.gg/<username>`, and account deletion you can undo for seven days. See [[Flashback Cloud|Flashback-Cloud]].
+- **A one-step installer** with a real install screen and no Visual C++ prompt, about 105 MB. See [[Installing and Updating|Installing-and-Updating]].
+- Plus keycap shortcut fields, a Ghost Mode switch in the tray, overlay changes without a buffer restart, Discord status settings that say plainly who sees your status and its **Get Flashback** link, and Flashback on .NET 10 with its own trimmed FFmpeg build.
+
+Release notes for every version are on [flashbk.gg/changelog](https://flashbk.gg/changelog).
 
 ---
 
@@ -62,12 +78,13 @@ These numbers describe one PC and one workload, measured on Flashback 0.6.22. To
 
 Flashback is free to download. Recording, screenshots, editing and your library never need an account or a payment.
 
-**Flashback Cloud** is an optional paid add-on, from US$2.99 a month plus tax. It hosts the clips and screenshots you choose to upload and gives each one a share link that plays in any browser. There is no free Cloud storage. With 0.8.0, Cloud also brings:
+**Flashback Cloud** is an optional paid add-on, from US$2.99 a month plus tax. It hosts the clips and screenshots you choose to upload and gives each one a share link that plays in any browser. There is no free Cloud storage. Cloud opens from its server, separately from app releases, and the **Cloud** tab in Flashback 0.8.0 shows whether it's open. With 0.8.0, Cloud is built to offer:
 
 - Per-clip visibility: Only me, Friends, Anyone with the link, or Public on my profile.
-- Profiles at `https://flashbk.gg/u/<username>`, friends, and a feed of your friends' clips.
+- Profiles at `https://flashbk.gg/u/<username>` (or the short `flashbk.gg/<username>`), friends, and a feed of your friends' clips.
 - Watching your clips and your friends' clips on a phone or any browser at `https://flashbk.gg/account`.
 - Automatic uploads for games you pick, and a "Flashback upload" voice command.
+- Account deletion you can undo by signing in again within seven days.
 
 Profiles and friends are available in the United States for now. Elsewhere, Cloud storage and share links work as usual. Start with [[Flashback Cloud|Flashback-Cloud]].
 

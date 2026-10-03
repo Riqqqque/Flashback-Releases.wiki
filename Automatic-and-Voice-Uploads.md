@@ -7,11 +7,11 @@ You need a Cloud account with a plan to upload. See [[Cloud Plans and Billing|Cl
 ## Turn on automatic uploads
 
 1. Open the **Cloud** tab and sign in.
-2. Find the **Upload settings** card.
-3. Turn on **Upload new clips automatically**.
-4. Tick the games whose new clips should upload.
-5. Choose **When** uploads run, and the upload limit while you play (both below).
-6. Check the default visibility. "New clips from the games you tick upload with the visibility above. Screenshots stay on this PC."
+2. Open the **Account** section (Ctrl+4). Under **Uploads**, expand **Automatic and voice uploads**; folded, it shows a one-line summary of your choices.
+3. Check **Who sees new uploads**, the visibility automatic, voice and Library uploads start with.
+4. Turn on **Upload new clips automatically**. "New clips from the games you tick upload with the visibility above. Screenshots stay on this PC."
+5. Under **Games**, tick the games whose new clips should upload. The list has the games in your Library and the games Flashback recognizes; you can choose up to 50.
+6. Choose **When automatic and voice uploads start**, and the upload limit while you play (both below).
 
 From then on, every new video saved from a ticked game joins the **Upload queue**. Clips already on your PC aren't added retroactively; upload those yourself.
 
@@ -44,7 +44,7 @@ Say **"Flashback upload"** or **"Flashback upload that"** (with or without "Hey"
 To use it, turn on both:
 
 - **Voice controls** in Settings (**Save captures with my voice**, the offline recognition behind "Flashback clip" and "Flashback screenshot"), and
-- **Voice: "Flashback upload"** in the Cloud tab's Upload settings.
+- **Voice upload** ("Flashback, upload") under **Automatic and voice uploads** in the Cloud tab's **Account** section.
 
 If voice controls are off in Settings, the Cloud tab tells you Flashback isn't listening for the phrase yet.
 
@@ -53,7 +53,7 @@ While the Cloud tab switch is off, Flashback doesn't even load the upload phrase
 What happens when you say it:
 
 1. Flashback saves a replay exactly like "Flashback clip", using your configured replay length.
-2. It queues the clip with your default visibility and your **When** setting, so by default it uploads once you finish playing.
+2. It queues the clip with your default visibility and your timing setting, so by default it uploads once you finish playing.
 3. When the upload finishes, if the clip has a link (Anyone with the link, or Public on my profile), the link is copied to your clipboard and the notice says "Uploaded to Cloud · Link copied".
 
 If the clip's game is also on your automatic list, the voice request takes over that queued item, so you still get the link copied. If you're signed out, have no plan, or uploads are paused, the clip is still saved and the notice ("Clip saved · not uploaded yet") explains why.

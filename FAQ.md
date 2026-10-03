@@ -41,7 +41,10 @@ An optional setting: one press saves your normal length, and a quick double pres
 MP4 files with AAC audio and hardware H.264 or HEVC video. **Auto** prefers verified hardware H.264, Flashback's most-tested path with the widest compatibility. Choose **HEVC** for better quality per bit when the PC can both record and play it; a failed HEVC start falls back to H.264 safely. Smaller-file exports can use hardware AV1. Resolutions: 720p, 1080p, 1440p, 4K UHD or source; frame rates: 30, 60, 120 or 240 FPS, when the hardware supports the combination. See [[Hardware encoding|Hardware-Encoding]].
 
 **Can it record my microphone?**
-Yes. System audio and an optional microphone share one mixed track by default. **Add editable audio tracks** (in **Settings > Audio**) adds separate desktop and microphone tracks alongside the mix, and can leave Discord, Spotify or the active browser out of the recording. See [[Audio]].
+Yes. Turn on **Include my microphone** in **Settings > Audio**. Clips have editable audio tracks by default: a **Flashback mix** that every player plays, a separate **Game and desktop** track and, when your microphone is on, a **Microphone** track you can adjust on its own in a video editor. You don't need a microphone for the tracks, and you can switch back to one mixed track in Settings. **Record audio from** picks which speakers or headset are recorded, and **Audio to leave out** can remove Discord, Spotify or the active browser. See [[Audio]].
+
+**My voice crackled in older clips. Is that fixed?**
+Yes. Clips recorded with 0.7.22 through 0.7.41 could have static on voice, because of how those versions placed captured audio. 0.8.0 writes captured audio back to back and joins segments sample for sample, so new recordings are clean. Old clips can't be repaired. If Flashback says **Your microphone is dropping audio**, the device itself is losing sound; see [[Troubleshooting Audio|Troubleshooting-Audio#my-microphone-drops-out-or-crackles]].
 
 **Will it show a capture border?**
 Automatic mode asks for Desktop Duplication first, which shows no border. If that doesn't deliver a real frame, the session switches to Windows Graphics Capture, which can show a Windows capture border. Flashback doesn't promise a border-free session. See [[Capture pipeline|Capture-Pipeline]].
@@ -53,10 +56,10 @@ Yes. By default it follows your game to the monitor it's on, and names and files
 Yes, if you turn them on in **Settings > Voice controls**. Say "Flashback clip", "Flashback save" or "Flashback screenshot" (optionally starting with "Hey"). With Cloud, "Flashback upload" saves a clip and queues it for upload, once you turn that on in the Cloud tab. Recognition runs offline on your PC, and your voice is never stored or uploaded. See [[Voice Commands|Voice-Commands]].
 
 **Can I trim a clip without another editor?**
-Yes. Click **Edit clip** (the pencil) on a clip, set exact start and end points, preview, and save beside the original or anywhere you like. The original is never changed. You can also make Discord-sized copies and, in 0.8, join several clips into a montage.
+Yes. Click **Edit clip** (the pencil) on a clip, or **Choose from library** in the Editor to search your clips by name, game or tag, then set exact start and end points, preview, and save beside the original or anywhere you like. The original is never changed. You can also make Discord-sized copies and, in 0.8, join 2 to 20 clips into a montage, adding them through the same library picker. See [[Editor and Montage|Editor-and-Montage]].
 
 **How do per-game profiles work?**
-Open a recognized game, then turn on **Use a profile for this game** in **Settings > Video** to give that game its own quality preset and replay length. Switching away to the desktop briefly doesn't reset your replay. See [[Per-Game Profiles|Per-Game-Profiles]].
+In **Settings > Video**, choose **Add game or app**, then pick an open program, browse to its `.exe`, or type its file name. It doesn't need to be a game Flashback recognizes. Each profile can have its own quality preset, replay length, game audio, microphone and mouse pointer, and Settings lists every profile with an on/off switch, a summary, and edit and remove buttons. A profile applies while its program is in front on the recorded display, and a profiled browser, launcher or chat app never takes over from a game that's still running. See [[Per-Game Profiles|Per-Game-Profiles]].
 
 **Why isn't the input overlay in my saved clip?**
 By design. Flashback saves a clean clip and keeps your key and mouse timeline in private metadata beside it. The overlay is drawn in when you export a copy from the Editor, so you can add, change or remove it later. See [[Overlays]].
@@ -93,7 +96,7 @@ Most likely the storage limit. With the default 20 GB, Flashback removes its old
 The buffer keeps your replay length plus the segment being recorded, in `%LOCALAPPDATA%\Flashback\Buffer`. Clips take roughly the bitrate times the time: about 116 MB per minute at Balanced (15 Mbps), audio included. The buffer doesn't count toward the storage limit and is cleaned up as it rolls. Settings shows a size estimate as you change quality. See [[Recording Quality and Presets|Recording-Quality-and-Presets]].
 
 **Can I control clip and folder names?**
-Yes. Change the Desktop label and folder, add custom game-name rules, and build filenames from game, process, date, time, timestamp and duration.
+Yes. In **Settings > Naming & organization**, pick a name preset (game first, date first, or no spaces) and a folder layout (a folder per game, game then month, a folder per month, or one folder), and a live preview shows the exact name and folder. **Customize names** lets you write your own pattern from game, app name, date, time, timestamp and length, and change the Desktop label, folder and game names. See [[Naming and Organization|Naming-and-Organization]].
 
 **Does uninstalling delete my clips?**
 No. Clips and settings live outside the app folder, so updating or uninstalling keeps them.
@@ -107,7 +110,7 @@ Only when you choose. Upload a clip yourself, say "Flashback upload", or turn on
 Pick a clip or screenshot and choose **Upload to Cloud**. Flashback prepares a browser-ready H.264/AAC copy of a clip only when needed, removes hidden file details from a screenshot's copy, uploads directly to storage through short-lived permissions, and leaves the original untouched. Interrupted uploads resume. See [[Flashback Cloud|Flashback-Cloud]].
 
 **How do I get Flashback Cloud?**
-Open the **Cloud** tab, sign in with Discord (or Google, where offered), and choose a plan. Checkout opens in your browser through Link, Stripe's checkout. Plans start at US$2.99 a month plus tax, you must be 13 or older, and you can cancel anytime from **Manage billing**.
+Open the **Cloud** tab. It shows whether Cloud is open for new accounts and uploads; Cloud opens from its server, separately from app releases. When it's open, sign in with Discord (or Google, where offered) and choose a plan. Checkout opens in your browser through Link, Stripe's checkout. Plans start at US$2.99 a month plus tax, you must be 13 or older, and you can cancel anytime from **Manage billing**.
 
 **Who can see my clips?**
 You choose for each clip. **Only me**: just you, signed in. **Friends**: you and the people you've accepted as friends. **Anyone with the link**: whoever has the link, and it previews in Discord. **Public on my profile**, for adults where offered: anyone who can see your profile. New uploads start as Only me. You can change one clip or all of a game's clips at any time, and get a new link so the old one stops working, though copies other services already made can't be recalled. See [[Sharing and visibility|Sharing-and-Visibility]].
@@ -132,6 +135,12 @@ Your profile, with your picture, display name and bio, and the clips you've set 
 **Where are profiles available?**
 In the United States for now. Accounts of people aged 13 to 17 keep friends-only profiles.
 
+**What's my profile link?**
+`flashbk.gg/u/<username>`. The short form `flashbk.gg/<username>` leads to the same page, and capital letters or an `@` don't matter. In the app, **Copy profile link** is in your profile card's **...** menu. A profile still shows only what each visitor is allowed to see. See [[Profiles and friends|Profiles-and-Friends#usernames]].
+
+**Can I undo deleting my Cloud account?**
+Yes, for seven days. Deleting takes your clips off the web at once, and everything is deleted for good seven days later. Sign in again before then and choose **Keep my account** to get your clips and profile back; a cancelled plan stays cancelled. See [[Cloud account and data|Cloud-Account-and-Data#delete-your-cloud-account]].
+
 **Can I watch my clips on my phone?**
 Yes. Sign in at [flashbk.gg/account](https://flashbk.gg/account) with Discord (or Google, where offered) on a phone or any browser to watch your Cloud clips, change who can see them, and catch up on what friends shared. Watching needs a Cloud account but no plan; uploads still come from Flashback on Windows. A clip shared by link plays in any browser without signing in. See [[Watching on the web and phone|Watching-on-the-Web-and-Phone]].
 
@@ -141,7 +150,7 @@ On their profile, open the three-dot (...) menu and choose **Block**, **Block an
 ## Privacy
 
 **What does the app send?**
-Without Cloud: an update check when you open the window, and an anonymous active-status token (on by default, can be turned off). Discord status goes only to the Discord app on your PC. The Cloud tab contacts Cloud only when you open it. No clip, game name, setting or hardware detail is sent anywhere unless you upload it. See [[Privacy]].
+Without Cloud: an update check when you open the window, and an anonymous active-status token (on by default, can be turned off). Discord status goes to the Discord app on your PC, which shows it, with a Get Flashback link, to people who can see your Discord activity; it never includes your game. The Cloud tab contacts Cloud only when you open it. No clip, game name, setting or hardware detail is sent anywhere unless you upload it. See [[Privacy]].
 
 **What does "Share anonymous active status" send?**
 Only a daily rotating anonymous token, used for an approximate count of devices seen in the last 30 minutes. It isn't an account total and includes no clips, game names, hardware, accounts, settings or feature usage. Turn it off in **Settings > Privacy & integrations > Share anonymous active status**.
@@ -160,11 +169,14 @@ Flashback checks the signed official feed once when you open its window and show
 **I'm on 0.7.40 or earlier and the update fails.**
 Expected: those versions don't recognize Flashback's new Microsoft signature, so they can't install current releases by themselves. On 0.7.39 and 0.7.40, Check for updates offers **Download installer**; versions before 0.7.39 may not show any update at all. Either way, open [flashbk.gg/update-repair](https://flashbk.gg/update-repair), quit Flashback from the tray, and run the current installer once (choose **Update** when setup asks). See [[Troubleshooting updates and install|Troubleshooting-Updates-and-Install]].
 
+**How big is the installer? Do I need to install anything else?**
+About 105 MB for 0.8.0, down from 137 MB for 0.7.41. The exact size and checksum of the current version are on [flashbk.gg/faq](https://flashbk.gg/faq). Nothing else is needed: the .NET runtime and the Visual C++ runtime the recorder uses ship inside Flashback, so setup is a single step with no extra prompt or download. See [[Installing and Updating|Installing-and-Updating]].
+
 **Why might Windows SmartScreen warn me?**
 The installer is signed by Flashback's verified publisher through Microsoft Artifact Signing, so Windows shows the verified publisher. Because the certificate is new, SmartScreen may still ask you to confirm while download reputation builds: if Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**. Compare the SHA-256 checksum with [flashbk.gg/faq](https://flashbk.gg/faq) and the release's `SHA256SUMS.txt`. See [[Verifying Downloads|Verifying-Downloads]].
 
 **Can Flashback start with Windows and stay in the tray?**
-Yes. **Launch after I sign in to Windows**, **Start with the window hidden** and **Keep Flashback running when I close the window** are separate settings in **Settings > Startup & background**. **Ghost Mode** hides the window, mutes Flashback and turns off its Discord status, while a quiet tray icon stays so you can reopen or quit.
+Yes. **Launch after I sign in to Windows**, **Start with the window hidden** and **Keep Flashback running when I close the window** are separate settings in **Settings > Startup & background**. **Ghost Mode** keeps the window closed at launch, mutes Flashback and turns off its Discord status, while the tray icon stays so you can reopen Flashback, turn Ghost Mode off or quit.
 
 ## Platform
 

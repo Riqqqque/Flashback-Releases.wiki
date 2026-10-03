@@ -6,15 +6,15 @@ Flashback works with Discord in five ways: an optional status on your Discord pr
 
 | Feature | What it does | Default |
 |---|---|---|
-| Discord status | Shows your replay buffer state as your Discord activity | On |
+| Discord status | Shows your replay buffer state as your Discord activity, with a **Get Flashback** button | On |
 | Discord copy | Makes a copy of a clip that fits Discord's upload limit | When you ask |
 | Link previews | Cloud share links show a poster and play in Discord | Depends on the clip's visibility |
-| Leave Discord out | Removes Discord audio from saved clips | Off |
+| Leave Discord out | Removes Discord audio from saved clips | Off (one choice in Settings > Audio) |
 | Discord sign-in | Signs you in to Flashback Cloud with Discord | When you sign in |
 
 ## Discord status (Rich Presence)
 
-When Flashback and the Discord desktop app are both running, your Discord profile can show that you're using Flashback and what the replay buffer is doing.
+When Flashback and the Discord desktop app are both running, your Discord profile can show that you're using Flashback and what the replay buffer is doing. People who can see your Discord activity see it, as with any other app's status.
 
 ### What it shows
 
@@ -27,15 +27,15 @@ When Flashback and the Discord desktop app are both running, your Discord profil
 | Problem | Replay needs attention |
 | Paused | Instant replay paused |
 
-Under that is the line "Fast local clips • no mandatory account", and two buttons: **Get Flashback** (opens flashbk.gg) and **Why Flashback** (opens the Why Flashback page).
+Under that is the line "Fast local clips • no mandatory account" and, while the buffer is running, how long it has been running. Two buttons sit underneath: **Get Flashback**, which opens [flashbk.gg](https://flashbk.gg), and **Why Flashback**, which opens the Why Flashback page. Discord shows the buttons to people who look at your profile, not to you, so a friend who sees your status is one click from the download.
 
 ### What it never shows
 
-Your game, window titles, clip names, files and recordings are never shared. The status shows only Flashback's own replay buffer state, so it doesn't reveal what you're playing.
+Your game, window titles, clip names, files and recordings are never shared. The status shows only Flashback's own replay buffer state and the two links to flashbk.gg, so it doesn't reveal what you're playing.
 
 ### How it connects
 
-Flashback talks to the **Discord desktop app on your PC** through Discord's local connection. It doesn't sign in to Discord, doesn't need your Discord account, and doesn't send anything to a Flashback server for this. If Discord isn't open, nothing happens; when Discord starts, Flashback connects quietly in the background.
+Flashback talks to the **Discord desktop app on your PC** through Discord's local connection, and Discord shows the status on your profile. Flashback doesn't sign in to Discord, doesn't need your Discord account, and doesn't send anything to a Flashback server for this. If Discord isn't open, nothing happens; when Discord starts, Flashback connects quietly in the background.
 
 ### Turn it off
 
@@ -76,7 +76,7 @@ If you need to stop a link working, use **Get a new link**. Previews Discord alr
 
 ## Keep Discord voices out of your clips
 
-Recording with friends in a voice channel? With **Add editable audio tracks** on, choose **Discord** under **Audio to leave out** in **Settings > Audio**. Your game sound and your own microphone stay; Discord's audio is removed from the clip. See [[Audio]].
+Recording with friends in a voice channel? Choose **Discord** under **Audio to leave out** in **Settings > Audio**. It works with the editable audio tracks that are on by default, with or without your microphone. Your game sound and your own microphone stay; Discord's audio is removed from the clip. See [[Audio]].
 
 ## Sign in to Flashback Cloud with Discord
 
@@ -84,7 +84,7 @@ Flashback Cloud uses Discord sign-in (and Google where offered). Sign-in happens
 
 ## Join the community
 
-Talk with other Flashback players, share clips and swap settings on the Flashback Discord server: https://discord.gg/eutwRqvfrw. More on what the server is for on [[Community and Discord|Community-and-Discord]].
+Talk with other Flashback players, share clips and swap settings on the Flashback Discord server: https://discord.gg/eutwRqvfrw. **Join the Flashback Discord** in **Settings > App updates** opens the same invite. More on what the server is for on [[Community and Discord|Community-and-Discord]].
 
 For account, billing or security questions, use the support form at https://flashbk.gg/support so a person can reply.
 

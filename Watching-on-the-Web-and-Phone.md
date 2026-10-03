@@ -30,8 +30,9 @@ A web session lasts up to 30 days. There are no passwords to remember.
 | **Friends** | `flashbk.gg/account/friends` | Add friends by @username, answer requests, see who you've blocked |
 | **Search** | `flashbk.gg/account/search` | Search **My clips** or **Friends' clips** by words, `#tag` or `game:<name>` |
 | **Collections** | `flashbk.gg/account/collections` | Create and edit collections (the app links here) |
-| **Profiles** | `flashbk.gg/u/<username>` | Anyone's profile you're allowed to see, grouped by game |
+| **Profiles** | `flashbk.gg/u/<username>`, or the short `flashbk.gg/<username>` | Anyone's profile you're allowed to see, grouped by game |
 | **Settings** | `flashbk.gg/account/settings` | Your profile, reactions, link identity, data download, sign out everywhere, account deletion |
+| **Account** | `flashbk.gg/account/overview` | Your plan and usage, your data, and a danger zone to sign out or delete the account |
 | **Shared clips** | `flashbk.gg/c/...` | Any link clip, signed in or not |
 
 Details on visibility, profiles and friends are on [[Sharing and Visibility|Sharing-and-Visibility]] and [[Profiles and Friends|Profiles-and-Friends]].
@@ -43,6 +44,7 @@ The account pages are designed phone-first:
 - **One column** on narrow screens, with no sideways scrolling.
 - **Videos play inline** with a poster, instead of jumping to full screen.
 - **Large tap targets** for every button.
+- **Quick profiles.** A profile page loads its header picture and first clips straight away, and going Back to a profile or collection doesn't reload it.
 - **No JavaScript needed** for any action. A small optional script on clip pages adds **Copy link** and, where your browser supports it, **Share** buttons and sends reactions without reloading the page; everything still works without it.
 
 ## Account tools on the web
@@ -51,7 +53,7 @@ You don't need the Windows app to look after your account. In **Settings** on th
 
 - **Download my data**: everything Flashback Cloud keeps about your account, as a JSON file.
 - **Sign out of all browsers and apps**: ends every session, including the app's. You can sign in again anytime.
-- **Delete Cloud account**: ends your plan now and removes your Cloud clips. Clips on your PC aren't touched.
+- **Delete Cloud account**: ends your plan now, takes your clips off the web, and deletes everything after seven days unless you sign in again and keep the account. You'll be asked to confirm it's you unless you signed in within the last few minutes. Clips on your PC aren't touched.
 - See **Your reports** (the reports you've sent) and manage the people you've blocked.
 
 See [[Cloud Account and Data|Cloud-Account-and-Data]] for what each of these does.

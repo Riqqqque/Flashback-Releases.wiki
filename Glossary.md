@@ -26,7 +26,7 @@ A newer, efficient video codec. Flashback uses hardware AV1 only for smaller-fil
 How much data per second the video uses, in megabits per second (Mbps). Higher means better quality and bigger files. Balanced records at 15 Mbps.
 
 **Capture health**
-An on-demand, read-only check on a saved clip that reports frame timing and audio sync from the file's packet timestamps. Found in a clip's three-dot menu.
+An on-demand, read-only check on a saved clip that reports frame timing and audio sync from the file's packet timestamps, plus the clip's microphone continuity. Found in a clip's three-dot menu.
 
 **Capture worker**
 The private, headless Flashback process that does the actual capture and encoding. If it fails, the app replaces it while your window, hotkeys and library keep working. See [[Isolated capture worker|Isolated-Capture-Worker]].
@@ -66,6 +66,9 @@ Flashback remembers the newest update it has accepted and refuses an older one, 
 **DPAPI**
 The Windows Data Protection API. Flashback uses it to protect your Cloud session and other secrets on your PC so only your Windows account can read them.
 
+**Editable audio tracks**
+The separate audio tracks Flashback adds to every clip by default: **Game and desktop**, and **Microphone** when the mic is on, next to the **Flashback mix**. A video editor can adjust each one on its own. See [[Audio]].
+
 **Edit list**
 An MP4 feature that tells a player to skip part of the video. Windows' own players ignore it, so from 0.8.0 Flashback starts clips on a keyframe instead of relying on one. See [[Audio and Video Sync|Audio-Video-Sync]].
 
@@ -81,11 +84,14 @@ Open-source media tools. Flashback ships its own LGPL build and runs it as separ
 **Finalize**
 Finish writing an MP4 file so it's complete and playable on its own.
 
+**Flashback mix**
+The first audio track in a clip: game and desktop sound plus your microphone at full level, with a limiter only where they'd clip. It's what players, Discord and browsers play. See [[Audio]].
+
 **Friends (visibility)**
 A Cloud visibility: you and your accepted friends, signed in. A Friends clip's link shows no preview in chat apps.
 
 **Ghost Mode**
-A setting that keeps the buffer running with no window, no sounds, no notifications and no Discord status. A quiet tray icon stays so you can reopen or quit.
+A setting that keeps the buffer running with no window at launch, no sounds, no notifications and no Discord status. The tray icon stays, with a checked Ghost Mode item to turn it off.
 
 **H.264**
 The most widely supported video codec. Flashback's default for the live buffer.
@@ -116,6 +122,9 @@ Mebibyte, 1,048,576 bytes. Memory figures in the benchmarks use MiB.
 **Microsoft Artifact Signing**
 Microsoft's code-signing service. Flashback's installers and program files are signed through it since 0.7.41, so Windows shows a verified publisher.
 
+**Microphone continuity**
+Whether a microphone delivered its audio without dropouts. Flashback counts the dropouts the device and Windows report, warns you when they repeat, and lists them for each clip in Capture health. See [[Audio]].
+
 **Montage**
 A single MP4 made by joining 2 to 20 of your clips, new in 0.8. Made entirely on your PC.
 
@@ -132,7 +141,7 @@ The frame time that 99% of frames beat. A lower number means fewer long, stutter
 Fetching frames at the rate you record (with a small margin) rather than at your monitor's refresh rate. It saves CPU and GPU work on high-refresh displays.
 
 **Per-game profile**
-Settings (quality preset and replay length) that apply only while a particular recognized game is running.
+Settings (quality preset, replay length, game audio, microphone and mouse pointer) that apply only while a particular game or app is in front. Any program can have one. See [[Per-Game Profiles|Per-Game-Profiles]].
 
 **Plan**
 A paid Flashback Cloud subscription (Plus, Pro or Creator) that lets you upload. Profiles, friends and watching need an account but no plan. See [[Cloud Plans and Billing|Cloud-Plans-and-Billing]].
@@ -142,6 +151,9 @@ A frame-timing tool that records when each frame is presented. Used in Flashback
 
 **Private memory**
 Memory a process has committed. It isn't the same as RAM in use, so it's reported separately from resident memory.
+
+**Profile link**
+The address of a Flashback Cloud profile, `flashbk.gg/u/<username>`. The short form `flashbk.gg/<username>` leads to the same page.
 
 **Public on my profile**
 A Cloud visibility for adults, where offered: anyone with the link, plus anyone who can see your profile.
@@ -156,6 +168,9 @@ A Windows way to read keyboard and mouse input without hooks. The optional input
 
 **ReadyToRun**
 Ahead-of-time compilation of .NET code to native code, so the app starts faster. Flashback is published this way.
+
+**Record audio from**
+The audio setting that picks which speakers or headset are recorded: the Windows default output, or one device you choose.
 
 **Recorder-off baseline**
 A benchmark run with no recorder running, used as the reference every recorder is compared against.

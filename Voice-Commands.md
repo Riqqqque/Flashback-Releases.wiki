@@ -33,7 +33,7 @@ A voice save behaves exactly like pressing your shortcut: same replay length, sa
 
 ## "Flashback, upload"
 
-The upload phrases need two switches: **Save captures with my voice** in Settings, and **Voice: "Flashback upload"** in the **Cloud** tab's upload settings. With both on, "Flashback, upload":
+The upload phrases need two switches: **Save captures with my voice** in Settings, and **Voice upload** under **Automatic and voice uploads** in the **Cloud** tab's **Account** section. **Open Cloud upload settings** in Settings takes you there. With both on, "Flashback, upload":
 
 1. Saves a replay, just like "Flashback, clip".
 2. Queues that clip for upload with your **default visibility** and the upload timing you chose (for example, after you stop playing).

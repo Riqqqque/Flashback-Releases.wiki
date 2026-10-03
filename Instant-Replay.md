@@ -53,14 +53,14 @@ The double-tap list only offers lengths longer than your normal one. With smart 
 
 ### Per-game lengths
 
-A recognized game can have its own replay length and quality preset. See [[Per-Game Profiles|Per-Game-Profiles]].
+Any game or app can have its own replay length and quality preset, along with its own audio and pointer settings. See [[Per-Game Profiles|Per-Game-Profiles]].
 
 ## What you get
 
 - **Format:** an MP4 with AAC audio and hardware-encoded H.264 or HEVC video, depending on your codec setting. See [[Recording Quality and Presets|Recording-Quality-and-Presets]].
 - **Name and folder:** by default `{game} {date} {time}`, for example `Elden Ring 2026-10-03 21-14-07.mp4`, inside a folder for that game. Everything about this is editable on [[Naming and Organization|Naming-and-Organization]].
 - **Location:** `%USERPROFILE%\Videos\Flashback` unless you choose another folder.
-- **Audio:** your system sound, plus your microphone if you turned it on. See [[Audio]].
+- **Audio:** your game and desktop sound, plus your microphone if you turned it on, in the **Flashback mix** every player plays, with separate editable tracks beside it. See [[Audio]].
 - **Start point:** the clip starts on the video keyframe at or just before the moment your replay length reaches back to, so it can run a moment longer than the length you picked. That keeps picture and sound in sync in every player.
 
 The original is yours to keep. Trimming, Discord copies and Cloud uploads always make a separate file and never change the clip Flashback saved.

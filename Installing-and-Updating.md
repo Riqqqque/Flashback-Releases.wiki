@@ -4,11 +4,11 @@ Flashback installs with one setup file and keeps itself current from inside the 
 
 ## One-step setup
 
-The installer is a single file, `Flashback-Setup-<version>.exe`, from https://flashbk.gg or this repository's [Releases page](https://github.com/Riqqqque/Flashback-Releases/releases/latest).
+The installer is a single file, `Flashback-Setup-<version>.exe`, from https://flashbk.gg or this repository's [Releases page](https://github.com/Riqqqque/Flashback-Releases/releases/latest). For 0.8.0 it's about 105 MB, down from 137 MB for 0.7.41; the exact size and checksum of the current version are on [flashbk.gg/faq](https://flashbk.gg/faq).
 
 - **Per-user install.** Flashback installs for your Windows user into `%LocalAppData%\Flashback.Desktop`. No administrator access, no extraction.
-- **Self-contained.** Flashback is built on .NET 10 and the runtime ships inside the app. The Microsoft Visual C++ runtime files the recorder engine needs ship in the app folder too, so setup has no prerequisite step, no extra download and nothing else to keep up to date separately.
-- **A real install screen.** On a PC without Flashback, setup goes straight to the Flashback install screen, fills its progress bar, then opens Flashback and closes. The window shows "Starting the replay buffer" while recording gets going.
+- **Self-contained.** Flashback is built on .NET 10 and the runtime ships inside the app. The Microsoft Visual C++ runtime files the recorder engine needs ship in the app folder too. Earlier versions installed the Visual C++ Redistributable first, behind its own dialog, a download and an administrator prompt; from 0.8.0 setup has no prerequisite step, no extra download and nothing else to keep up to date separately.
+- **A real install screen.** On a PC without Flashback, setup goes straight to the Flashback install screen, a still image with the name and version whose bottom bar fills with real progress, then opens Flashback and closes. The window opens right away and shows "Starting the replay buffer" while recording gets going, instead of waiting for the recorder first.
 - **Safe over the top.** Running the installer over an existing copy upgrades or repairs it in place. Clips, settings, hotkeys, your startup choice and Library metadata stay where they are. Setup asks first, though; see [Running setup over an existing install](#running-setup-over-an-existing-install).
 
 Current releases in this repository (0.6.74 and later) are immutable tags with exactly two files: the installer and `SHA256SUMS.txt`. GitHub also lists **Source code** archives on every release; those contain only this repository's README, not Flashback. To check a download, see [[Verifying Downloads|Verifying-Downloads]].
@@ -61,6 +61,9 @@ Releases only roll forward. If a release has a problem, it is fixed by a newer r
 | **Not enough free space on &lt;drive&gt;** | The update needs room to download and unpack, and the drive is too full. It isn't retried automatically | Free the amount shown, then press **Check for updates** again |
 | A message asking you to check the PC's date and time | A signature time check failed because the clock is far off | Turn on **Set time automatically** in Windows Settings > Time & language, then try again |
 | **Download installer** | Verification failed, or downloading keeps failing | Use the button, or go to https://flashbk.gg/update-repair, and run the installer once |
+| A quiet "will try again later" note | You were offline when the window opened. This isn't an error and doesn't count toward offering the installer | Nothing; it checks again next time, or press **Check for updates** |
+| A newer version is offered mid-download | A newer release was published while you were downloading or waiting to restart | Download the newer one; the older download is discarded safely |
+| The download starts over | A resumed download was damaged, for example by a power cut, and failed its signed hash check | Nothing; Flashback starts it again once from scratch, and the result must still match the signed size and hash |
 | **Download repair installer** / **Restart and repair** | The normal handoff couldn't finish last time, so Flashback offers the signed installer instead | Click it. Your clips and settings stay in place |
 
 ## How updates are verified

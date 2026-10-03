@@ -12,7 +12,7 @@
 | **Knows which game you're playing** | It looks at which program is in front on the recorded display and reads that program's **file path**, for example `...\Steam\steamapps\common\<game>\game.exe`. It never reads the game's memory. |
 | **Listens for your save shortcut** | Through the standard Windows `RegisterHotKey` service. Windows tells Flashback when the shortcut is pressed; unless you turn on the input overlay, Flashback never sees your other keystrokes. |
 | **Draws the input overlay** (only if you turn it on) | It reads key and mouse-button states with Windows **Raw Input** on a hidden, message-only window, only while the overlay is enabled. The overlay is drawn into an exported copy later, never on screen during play. |
-| **Shows a Discord status** (optional) | It passes a status like "Instant replay ready" to the Discord app on your PC. It never includes your game. |
+| **Shows a Discord status** (optional) | It passes a status like "Instant replay ready" to the Discord app on your PC, which shows it on your profile. It never includes your game, and it never touches the game itself. |
 
 ## What Flashback never does
 

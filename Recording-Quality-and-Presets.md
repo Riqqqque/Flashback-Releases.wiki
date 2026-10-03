@@ -19,7 +19,7 @@ A preset sets resolution, frame rate and bitrate in one click. Pick one, then fi
 
 Quality used to target 30 Mbps. It now uses a tuned 21 Mbps, which keeps the resolution and frame rate without needless file size.
 
-You can give individual games their own preset with [[Per-Game Profiles|Per-Game-Profiles]].
+You can give any game or app its own preset with [[Per-Game Profiles|Per-Game-Profiles]].
 
 ## Video settings
 

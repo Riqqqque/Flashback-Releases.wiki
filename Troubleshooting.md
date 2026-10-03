@@ -20,8 +20,9 @@ Find your symptom below and follow the link. Most problems have a quick fix, and
 | The input overlay isn't in my saved clip | By design: it's added when you export. See [Overlays](Overlays#add-or-remove-it-on-export) |
 | "Flashback shortcut unavailable" notice | [Shortcuts: conflicts](Shortcuts#conflicts-are-caught-before-they-bite) |
 | Picture late against sound in a Windows player | [Audio and video sync](Audio-Video-Sync#where-a-saved-clip-starts-080) |
-| No sound, or no microphone | [Audio: no sound](Troubleshooting-Audio#no-desktop-audio-or-no-microphone) |
-| Crackling, popping or dropouts | [Audio: crackle checks](Troubleshooting-Audio#crackling-popping-or-dropouts) |
+| No sound, no microphone, or the wrong headset recorded | [Audio: no sound](Troubleshooting-Audio#no-desktop-audio-or-no-microphone) |
+| Crackling, popping or dropouts, or "Your microphone is dropping audio" | [Audio: microphone dropouts and crackle](Troubleshooting-Audio#my-microphone-drops-out-or-crackles) |
+| Can't hear my voice or the game separately in an editor | [Audio: editable tracks](Troubleshooting-Audio#only-one-audio-track-plays-or-i-cant-adjust-my-voice) |
 | Audio out of sync | [Audio: sync](Troubleshooting-Audio#audio-out-of-sync) |
 | Excluded app still audible | [Audio: app exclusion](Troubleshooting-Audio#an-excluded-app-is-still-audible) |
 | Voice commands don't trigger, or trigger by themselves | [Audio: voice commands](Troubleshooting-Audio#voice-commands) |
@@ -31,7 +32,10 @@ Find your symptom below and follow the link. Most problems have a quick fix, and
 | "Flashback could not start" | [Install: won't start](Troubleshooting-Updates-and-Install#flashback-could-not-start) |
 | Two copies of Flashback in Installed apps | [Install: two copies](Troubleshooting-Updates-and-Install#two-copies-in-installed-apps) |
 | Going back to an older version | [Install: going back](Troubleshooting-Updates-and-Install#going-back-to-an-older-version) |
+| The Cloud tab says Cloud isn't open yet | [Cloud: not open](Troubleshooting-Cloud#the-cloud-tab-says-cloud-isnt-open) |
 | Can't sign in to Cloud, or an upload is paused | [Troubleshooting Cloud](Troubleshooting-Cloud) |
+| "Try again tomorrow" in Cloud | [Cloud: daily limits](Troubleshooting-Cloud#try-again-tomorrow) |
+| Deleted my Cloud account and want it back | [Cloud: deleting your account](Troubleshooting-Cloud#deleting-your-cloud-account) |
 | Link doesn't preview in Discord, or friends can't see a clip | [Troubleshooting Cloud](Troubleshooting-Cloud) |
 
 ## Before you ask for help

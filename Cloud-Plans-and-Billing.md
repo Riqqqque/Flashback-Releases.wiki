@@ -106,7 +106,7 @@ Email support@flashbk.gg with the date and amount, or ask Link support. A full r
 
 ## Deleting your account
 
-Deleting your Cloud account cancels any paid plan immediately (the month already started isn't refunded), stops your share links at once, and normally removes your Cloud content within seven days. See [[Cloud Account and Data|Cloud-Account-and-Data]].
+Deleting your Cloud account cancels any paid plan immediately (the month already started isn't refunded), stops your share links at once, and deletes your Cloud content seven days later. If you sign in again within those seven days and choose **Keep my account**, your clips come back but the plan stays cancelled; choose a plan again to keep uploading. See [[Cloud Account and Data|Cloud-Account-and-Data#delete-your-cloud-account]].
 
 ## Quick answers
 

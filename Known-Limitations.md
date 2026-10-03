@@ -18,9 +18,13 @@ What Flashback doesn't do, or doesn't promise, in 0.8.0. It's better to know the
 
 ## Audio
 
-- **Share copies use the mixed track.** Discord copies and Cloud uploads keep one mixed audio track for compatibility, even if you record separate tracks.
-- **App exclusion covers Discord, Spotify and the active browser**, and needs **Add editable audio tracks** on.
-- **Leaks into the microphone.** A virtual mic, Stereo Mix-style input or speaker bleed can carry desktop audio into your microphone track and into voice-command listening.
+- **Share copies use the Flashback mix.** Discord copies and Cloud uploads keep one mixed audio track for compatibility, even though clips carry editable tracks.
+- **Most players play only the first track.** That's the Flashback mix, which is what you want for watching; adjusting the Game and desktop or Microphone track on its own needs a video editor that shows every audio stream.
+- **With editable tracks off, segment joins lose about 10 ms.** The recorder's single mixed track starts each new segment with a short silence, which Flashback fades over rather than letting it click. Editable tracks, on by default, have no such gap.
+- **Old clips keep their crackle.** Voice static in clips recorded with 0.7.22 through 0.7.41 can't be repaired; new recordings are clean.
+- **App exclusion covers Discord, Spotify and the active browser**, uses editable tracks, and removes an app only from the device Flashback records. An app playing on several devices at once is left in, with a warning.
+- **Dropouts from the device can't be fixed by Flashback.** When a microphone or its USB connection drops audio, Flashback tells you, but the sound is already lost before it reaches Flashback.
+- **Leaks into the microphone.** A virtual mic, Stereo Mix-style input or speaker bleed can carry desktop audio into your Microphone track and into voice-command listening.
 
 ## Benchmarks
 
@@ -35,6 +39,7 @@ What Flashback doesn't do, or doesn't promise, in 0.8.0. It's better to know the
 
 ## Cloud and social
 
+- **Cloud opens separately from app releases.** The Cloud tab shows whether new accounts and uploads are open; until they are, clips stay on your PC.
 - **No free Cloud storage**, no free trial. Recording, editing and your library stay free.
 - **Profiles, friends and the feed are United States only for now.** Cloud storage and links work elsewhere.
 - **Not in 0.8:** comments, following people who aren't friends, direct messages, a public directory or discovery, and search-engine indexing of profiles or clips.

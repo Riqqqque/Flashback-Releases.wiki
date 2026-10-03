@@ -52,7 +52,7 @@ See [[Sharing and visibility|Sharing-and-Visibility]].
 
 ## Discord status
 
-Flashback can show a Discord status such as "Instant replay ready", with buttons to get Flashback or read why. It **never shows which game you're playing**, and it's sent only to the Discord app on your PC. Turn it off in Settings, or use Ghost Mode.
+Flashback can show a Discord status such as "Instant replay ready", with **Get Flashback** and **Why Flashback** buttons that people who view your profile can click. It **never shows which game you're playing**. Flashback passes it only to the Discord app on your PC, and Discord shows it to people who can see your activity. Turn it off in Settings, or use Ghost Mode. See [[Discord Integration|Discord-Integration]].
 
 ## Be good to each other
 

@@ -6,7 +6,7 @@ A recorder that works for ten minutes and fails at minute forty is worse than us
 
 - **Automated tests** cover settings, naming, game recognition rules, storage-limit decisions, update verification, A/V sync logic at segment joins, the installer contents and much more, without needing a display or a GPU.
 - **The FFmpeg build** is checked against the list of components Flashback relies on, so an image change can't quietly add or drop a feature. See [[FFmpeg Build|FFmpeg-Build]].
-- **Packaging checks** confirm signatures, the full-package-only update feed, the checksum file, and that every native file ships with the exact Microsoft Visual C++ runtime it needs beside it.
+- **Packaging checks** confirm signatures, the full-package-only update feed, the checksum file, and that every native file ships with the exact Microsoft Visual C++ runtime it needs beside it. The hardware gates run the recorder on that same shipped runtime, not on whatever copy Windows has, and fail if Windows loads any other.
 - **Install and update smoke tests** install the new setup on a clean Windows user or in Windows Sandbox, update from the previous public release, and check that settings, the startup entry and the Start menu come through intact and nothing is left behind on uninstall.
 
 ## The hardware gate
@@ -27,6 +27,16 @@ The gate doesn't launch or control the game, doesn't change display or audio set
 ### The audio-sync gate
 
 A separate controlled check plays **visible flashes together with tone pulses** on known, isolated audio routes, records them through Flashback in both the single mixed-track mode and the editable-tracks mode, then decodes every saved audio stream and measures where each pulse lands against its flash. The transport delay of the test setup itself is measured and removed, so only the offset Flashback adds is judged. See [[Audio and Video Sync|Audio-Video-Sync]].
+
+### The audio fidelity gate (0.8.0)
+
+Sync isn't the only thing that matters: a clip can be perfectly in time and still crackle. From 0.8.0 the release gate also runs an audio fidelity check:
+
+- **Recorded device timing, replayed.** Real packet timing captured from audio devices, jitter included, is played back through Flashback's capture timeline without any hardware, to check that clean audio comes out continuous.
+- **A real run on a virtual audio cable.** Test audio plays into a virtual cable while Flashback records it through its real capture, segment rotation and join path, and an independent capture records the same sound as a control. Flashback's Microphone track and its joined export are compared with the control **sample for sample**. Any inserted or dropped sample, click, inserted silence, clipping, or difference above -80 dBFS fails the gate.
+- **The mixed track too.** A second run records the single mixed track with jittered segment rotations and measures every join, which may show only the recorder's own short start-up silence, faded so it doesn't click.
+
+The check refuses to run if any other app is recording the same cable, so no other program receives its test audio. A fidelity failure stops a release; a PC that simply lacks the cable gets a warning instead.
 
 ### The worker recovery checks
 

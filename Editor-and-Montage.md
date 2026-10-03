@@ -4,17 +4,29 @@ Flashback has a built-in editor for the jobs you actually do with game clips: cu
 
 ![The Editor: a clip preview, the storyboard timeline with trim handles, Save trimmed copy and the Discord copy panel](images/app-editor.png)
 
-*The Editor, shown on Flashback 0.7.41.*
+*The Editor, shown on Flashback 0.7.41. In 0.8.0 the top of the Editor also has **Trim** and **Montage** modes, and **From library** and **Open file** replace Replace video.*
 
 ## Open a clip in the Editor
 
-There are three ways in:
+The Editor has two modes at the top: **Trim** (one clip, or a Discord-ready copy) and **Montage** (several clips joined into one). In Trim mode there are four ways in:
 
 - In the **Library**, click **Edit clip** on any video.
-- Open the **Editor** tab and click **Choose video**.
-- Drag a video onto the Editor. It accepts **MP4, M4V, MOV, MKV and WebM**, so you can trim files that didn't come from Flashback too.
+- Open the **Editor** tab and click **Choose from library** to pick one of your Flashback clips.
+- Click **Open file** to choose any **MP4, M4V, MOV, MKV or WebM** file on your PC, so you can trim files that didn't come from Flashback too.
+- Drag a video onto the Editor.
 
-To swap to a different video, use **Replace video**.
+With a clip open, **From library** and **Open file** in the Editor's toolbar swap to a different video.
+
+### The library picker
+
+**Choose from library** opens a picker over your Library, so you don't have to dig through File Explorer:
+
+- **Search** by clip name, game or tag, or type `#tag` for one tag only. Press Down to move from the search box into the list.
+- **Filter** to one game folder.
+- **RECENT** shows your newest clips up front, with thumbnails, lengths and dates. The clip already open in the Editor is marked **IN EDITOR**.
+- Double-click a clip or press **Enter** to open it. **Open a file instead** hands over to the file dialog.
+
+If a clip is deleted while the picker is open, it's taken off the list with a notice instead of failing in the Editor.
 
 The Editor only does work while you're using it. It builds the storyboard (the strip of frames along the timeline) once when you open a clip, holds it in memory, and closes its preview player when you leave the Editor or minimize Flashback. Nothing about editing runs in the background while you play.
 
@@ -81,7 +93,8 @@ A montage joins several clips into one MP4, in the order you choose, with each c
 ### Start a montage
 
 - In the **Library**, click **Select**, pick at least two videos and click **Make montage**. They open in montage mode in the Library's current order. Screenshots are left out with a note.
-- Or in the Editor, choose montage mode and use **Add clips**, or drag videos in. **Add** adds more videos from your PC later.
+- Or in the Editor, choose **Montage** and click **Add clips**. It opens the same library picker as Trim mode, where you can pick several clips in the order you want them to play, up to the room the montage has left. **Open a file instead** adds videos from elsewhere on your PC, and you can also drag videos in.
+- **Add**, beside **MONTAGE CLIPS**, adds more clips later from your library or your PC.
 
 ### Build it
 

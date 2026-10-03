@@ -11,7 +11,8 @@ Flashback runs on 64-bit Windows 11 with a graphics card or integrated GPU that 
 | **Account** | None. Recording, screenshots, editing and the library work without one |
 | **Internet** | Only to download Flashback, check for updates, or use Cloud. Recording works offline |
 | **Administrator access** | Not needed. Flashback installs for your Windows user |
-| **Separate runtime** | Not needed. Everything Flashback uses ships inside the installer |
+| **Separate runtime** | Not needed. The .NET and Visual C++ runtimes Flashback uses ship inside the installer |
+| **Download** | About 105 MB for 0.8.0 |
 
 ## Operating system
 
@@ -61,7 +62,7 @@ Because Flashback records the display instead of hooking into the game, it works
 
 | What | Where | How big |
 |---|---|---|
-| The app | `%LocalAppData%\Flashback.Desktop` | The installer size is listed at https://flashbk.gg/faq |
+| The app | `%LocalAppData%\Flashback.Desktop` | The 0.8.0 installer is about 105 MB; the current size is listed at https://flashbk.gg/faq |
 | Rolling replay buffer | `%LOCALAPPDATA%\Flashback\Buffer` | Bounded. Flashback keeps only the short segments your replay length needs |
 | Saved clips and screenshots | `%USERPROFILE%\Videos\Flashback` by default | Up to your storage limit: 20 GB by default, or Unlimited |
 
@@ -71,7 +72,7 @@ The size of each clip depends on the preset, bitrate and length. Settings shows 
 
 | For | You need |
 |---|---|
-| Microphone recording | A microphone. Off by default |
+| Microphone recording | A microphone. Off by default; editable audio tracks work without one |
 | Voice commands | A microphone. Recognition runs offline on your PC; nothing is uploaded |
 | Discord status | The Discord app on the same PC. On by default, and you can turn it off |
 | Flashback Cloud | An internet connection, a web browser, a Discord account (or Google where offered), and you must be 13 or older. Uploading needs a paid plan |

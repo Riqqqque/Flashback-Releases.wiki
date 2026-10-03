@@ -19,7 +19,7 @@ You can confirm the file is the official one before running it: compare its SHA-
 
 ## 2. Run the installer
 
-Double-click `Flashback-Setup-<version>.exe`. Setup installs Flashback for your Windows user, so there is no administrator prompt, nothing to extract, and no separate runtime or prerequisite to install. The Flashback install screen shows the version and a progress bar along the bottom; when it fills, Flashback opens by itself and its window shows the replay buffer starting.
+Double-click `Flashback-Setup-<version>.exe` (about 105 MB for 0.8.0). Setup installs Flashback for your Windows user, so there is no administrator prompt, nothing to extract, and no Visual C++ or other runtime to install first: everything the recorder needs ships inside Flashback. The Flashback install screen shows the version and a progress bar along the bottom; when it fills, Flashback opens by itself and its window shows the replay buffer starting.
 
 Already have Flashback? Setup first asks whether to **Update** (or **Repair**, for the same version) and closes a running Flashback, so quit it from the tray first. See [[Installing and Updating|Installing-and-Updating#running-setup-over-an-existing-install]].
 
@@ -46,11 +46,12 @@ Flashback lives in the notification area next to the clock. The replay buffer st
 |---|---|
 | Status line | Shows the buffer state, for example starting or recording |
 | Voice status | Shows whether voice controls are listening |
+| Open Flashback | Opens the main window |
+| Open clips folder | Opens your clips in File Explorer |
 | Save replay | Saves the replay right now |
 | Take screenshot | Saves a PNG of the recorded display |
 | Pause buffer / Start buffer | Stops or restarts the rolling buffer |
-| Open Flashback | Opens the main window |
-| Open clips folder | Opens your clips in File Explorer |
+| Ghost Mode | Turns Ghost Mode on or off; checked while it's on |
 | Quit | Closes Flashback completely |
 
 Can't see the icon? Windows may have tucked it behind the **Show hidden icons** arrow next to the clock. You can drag it out onto the taskbar so it's always visible.
@@ -61,16 +62,16 @@ Closing the window doesn't stop recording. Flashback keeps running in the tray u
 
 ![The Replay tab: buffer status, Save replay, Screenshot and Pause buffer buttons, and recent clips](images/app-replay.png)
 
-*The Replay tab, shown on Flashback 0.7.41.*
+*The Replay tab, shown on Flashback 0.7.41. In 0.8.0 the folder clips save to is shown inside the status card.*
 
 The sidebar on the left has six tabs:
 
 | Tab | What it's for |
 |---|---|
-| **Replay** | Buffer status, **Save replay**, **Screenshot**, **Pause buffer**, your current quality and your newest clips. See [Instant Replay](Instant-Replay) |
+| **Replay** | Buffer status and where clips are saving, **Save replay**, **Screenshot**, **Pause buffer**, your current quality and your newest clips. See [Instant Replay](Instant-Replay) |
 | **Library** | Every clip and screenshot, with search, tags, filters and actions. See [[Library]] |
-| **Cloud** | Optional Flashback Cloud: uploads, share links, friends and your feed. See [Flashback Cloud](Flashback-Cloud) |
-| **Editor** | Trim a clip, make a Discord-sized copy, or build a montage. See [Editor and Montage](Editor-and-Montage) |
+| **Cloud** | Optional Flashback Cloud: whether it's open, then your feed, Cloud clips, friends and account. See [Flashback Cloud](Flashback-Cloud) |
+| **Editor** | Trim a clip, make a Discord-sized copy, or build a montage, opening clips straight from your library. See [Editor and Montage](Editor-and-Montage) |
 | **Overlays** | Design the optional keyboard and mouse overlay. See [[Overlays]] |
 | **Settings** | Everything else. See [Settings Reference](Settings-Reference) |
 
@@ -105,8 +106,10 @@ Everything below works out of the box. Change any of it in **Settings** when you
 | Quality preset | Balanced: 1080p, 60 FPS, 15 Mbps |
 | Video codec | Auto (hardware H.264) |
 | Display | Automatic: follows the active game |
-| System audio | On |
+| Game and desktop audio | On, from the Windows default output |
 | Microphone | Off |
+| Editable audio tracks | On (Flashback mix, plus Game and desktop, plus Microphone when it's on) |
+| Clip names and folders | Game, date, time (for example `Elden Ring 2026-10-03 21-14-07.mp4`), one folder per game |
 | Clip folder | `%USERPROFILE%\Videos\Flashback` |
 | Storage limit | 20 GB of saved captures |
 | Launch after I sign in to Windows | Off |
@@ -118,7 +121,7 @@ Everything below works out of the box. Change any of it in **Settings** when you
 
 ### Change the save shortcut
 
-In **Settings > Storage & shortcuts**, click the shortcut control and press the key or combination you want. A single key works, and so does any mix of Ctrl, Alt, Shift and Win. Flashback checks with Windows before saving it, so a shortcut that is reserved or already used by another app can't replace the one that works. Press **Esc** to cancel. Keys that would get in the way of typing on their own, like Enter or a single letter, are refused.
+In **Settings > Storage & shortcuts**, click the shortcut field and press the key or combination you want; the field shows each key as a keycap. An F-key or numpad key works on its own, and other keys work with Ctrl, Alt or Win. Flashback checks with Windows before saving it, so a shortcut that is reserved or already used by another app can't replace the one that works. Press **Esc** to cancel, or the reset button to go back to the default. Keys that would get in the way of typing on their own, like Enter or a single letter, are refused.
 
 ### Pick a quality preset
 
@@ -129,7 +132,7 @@ In **Settings > Storage & shortcuts**, click the shortcut control and press the 
 | Quality | 1440p, 60 FPS, 21 Mbps | You want sharper footage |
 | High motion | 1080p, 120 FPS, 24 Mbps | You play fast games and want smoother motion |
 
-Settings shows an estimated file size as you change these. You can also give individual games their own preset and replay length; see [[Per-Game Profiles|Per-Game-Profiles]].
+Settings shows an estimated file size as you change these. You can also give any game or app its own preset, replay length, audio and pointer settings; see [[Per-Game Profiles|Per-Game-Profiles]].
 
 ### Start Flashback with Windows
 
@@ -137,11 +140,11 @@ Turn on **Launch after I sign in to Windows** in **Settings > Startup & backgrou
 
 ### Record your microphone
 
-Microphone recording is off by default. Turn on **Include my microphone** in **Settings > Audio** and pick your device. Desktop sound and your mic are mixed into one track unless you turn on **Add editable audio tracks**. See [[Audio]].
+Microphone recording is off by default. Turn on **Include my microphone** in **Settings > Audio** and pick your device. Clips then carry your voice in the **Flashback mix** that every player plays, and on its own **Microphone** track for editing. To record a particular headset rather than the Windows default output, pick it under **Record audio from**. See [[Audio]].
 
 ### Go quiet with Ghost Mode
 
-**Ghost Mode** (in **Settings > Startup & background**) keeps the replay buffer running with no window, no app sounds, no notifications and no Flashback-managed Discord status. A quiet tray icon stays so you can reopen or quit. See [[Ghost Mode|Ghost-Mode]].
+**Ghost Mode** (in **Settings > Startup & background**, or the tray menu) keeps the replay buffer running with no window at launch, no app sounds, no notifications and no Flashback Discord status. The tray icon stays so you can reopen Flashback, turn Ghost Mode off or quit. See [[Ghost Mode|Ghost-Mode]].
 
 ## Where to next
 

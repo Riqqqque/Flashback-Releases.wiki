@@ -6,7 +6,7 @@ Changes wait until you press **Apply changes** at the bottom of the page. The fo
 
 ![Settings: themes, the window outline and the four recording presets](images/app-settings.png)
 
-*Settings, shown on Flashback 0.7.41.*
+*Settings, shown on Flashback 0.7.41. The tables below describe 0.8.0, which adds the saved profiles list, name presets and folder layouts, and **Record audio from**.*
 
 ## Appearance
 
@@ -34,17 +34,18 @@ Four one-click presets: **Competitive**, **Balanced** (default), **Quality** and
 | **Smart replay length** | A longer **Double-tap** length for a quick double press of the save shortcut. |
 | **Video quality** | The bitrate, 4 to 100 Mbps, with a size estimate. |
 | **Show the mouse pointer in recordings** | On by default. |
-| **Use a profile for this game** | Gives the recognized game its own **Quality** preset and replay length. **Remove this game** and **Clear all** manage saved profiles. See [Per-Game Profiles](Per-Game-Profiles). |
+| **Use a profile for this game** | Shown while a recognized game is in front: gives that game its own **Quality** preset and replay length. **Remove this game** and **Clear all** manage saved profiles. |
+| **Saved profiles** / **Add game or app** | Every saved profile, with an on/off switch, a summary of what it changes, and **Edit** and **Remove**. **Add game or app** makes a profile for any program, recognized or not, with its own quality, replay length, game audio, microphone and mouse pointer. See [Per-Game Profiles](Per-Game-Profiles). |
 
 ## Naming & organization
 
 | Control | What it does |
 |---|---|
-| **Detect games for capture names** | Uses the foreground game on the recorded display in names; otherwise the desktop label. |
-| **Create a separate folder for each game** | Sorts captures into game and desktop folders. |
-| **Desktop label** / **Desktop folder** | What non-game captures are called and where they go. |
-| **Replay filename pattern** / **Screenshot filename pattern** | Built from `{game}`, `{process}`, `{date}`, `{time}`, `{timestamp}` and `{duration}`, with live previews. |
-| **Custom game names** | One rule per line, such as `cs2 = Counter-Strike 2 \| CS2 Clips`, to rename or refile games Flashback recognizes. |
+| **Name captures after the game you're playing** | On by default. Uses the game in front on the recorded display. A game Flashback doesn't know uses its window or app name; anything else uses the desktop label. |
+| **File names** | A name preset: **Game, date, time (default)**, **Game - date, time**, **Date, time - game** or **Game_timestamp, no spaces**, or **Custom pattern**. |
+| **Folders** | **A folder for each game** (default), **Game, then month**, **A folder for each month** or **Everything in one folder**. |
+| **PREVIEW** | The exact file name and folder your next replay and screenshot will get. |
+| **Customize names** | Opens the **Replay name pattern** and **Screenshot name pattern** (with a picker for the name pieces), the **Desktop label** and **Desktop folder**, and **Custom game names**: one rule per line, such as `cs2 = Counter-Strike 2 \| CS2 Clips`. |
 
 See [[Naming and Organization|Naming-and-Organization]].
 
@@ -53,7 +54,7 @@ See [[Naming and Organization|Naming-and-Organization]].
 | Control | What it does |
 |---|---|
 | **Share anonymous active status** | On by default. Sends only a daily rotating anonymous token for the public active-user count on the website. Turn it off and you leave the count within 30 minutes. |
-| **Show Flashback on my Discord profile** | On by default. Shows only Flashback's replay-buffer status in your Discord activity, never your game. See [Discord Integration](Discord-Integration). |
+| **Show Flashback on my Discord profile** | On by default. People who can see your Discord activity see Flashback's replay-buffer status and a **Get Flashback** link to flashbk.gg, never your game. See [Discord Integration](Discord-Integration). |
 
 See [[Privacy]].
 
@@ -69,11 +70,12 @@ See [[Privacy]].
 
 | Control | What it does |
 |---|---|
-| **Record game and desktop audio** | On by default. Records audio playing through your Windows default playback device. |
+| **Record game and desktop audio** | On by default. Records audio playing through the device under **Record audio from**. |
+| **Record audio from** | **Default output (follows Windows)**, or a specific speaker or headset to always record. A chosen device that's unplugged falls back to the default output until it's back. |
 | **Include my microphone** | Off by default. |
-| **Microphone** | A specific microphone, or follow the Windows default. |
-| **Add editable audio tracks** | Keeps the normal mix and adds separate desktop-sound and microphone tracks. Needs both audio sources on. |
-| **Audio to leave out** | Any combination of **Discord**, **Spotify** and **Browser**, with editable tracks on. |
+| **Microphone** | A specific microphone, or **Default microphone** to follow Windows. |
+| **Add editable audio tracks** | On by default. Keeps the Flashback mix and adds a separate Game and desktop track, plus a Microphone track when the microphone is on. Works without a microphone. |
+| **Audio to leave out** | Any combination of **Discord**, **Spotify** and **Browser**, with editable tracks on. The microphone is optional. |
 
 See [[Audio]].
 
@@ -94,8 +96,9 @@ See [[Voice Commands|Voice-Commands]]. The "Flashback upload" command is switche
 | **Clip folder** | Where clips and screenshots go. Default `%USERPROFILE%\Videos\Flashback`. **Browse** to change it. |
 | **Storage limit** / **Unlimited** | 1 to 250 GB (default 20 GB), or never remove captures automatically. See [Storage Limit](Storage-Limit). |
 | **Storage intelligence > Review** | A read-only scan for large, old and duplicate captures. |
-| **Replay shortcut** | Default **Ctrl+Shift+F10**. Click and press new keys; **Reset** restores the default. |
+| **Replay shortcut** | Default **Ctrl+Shift+F10**, shown as keycaps. Click the field and press new keys; the reset button restores the default. |
 | **Screenshot** | Default **Ctrl+Shift+F11**. Works even while the replay buffer is paused. |
+| **Clip tools** | Shows whether Flashback's bundled FFmpeg, used for saving, trimming and exports, is ready. |
 
 See [[Shortcuts]].
 
@@ -106,11 +109,11 @@ See [[Shortcuts]].
 | **Launch after I sign in to Windows** | Off by default. Starts Flashback for this Windows account, with no password or administrator prompt. |
 | **Start with the window hidden** | Flashback starts buffering from the tray icon without opening its window. |
 | **Keep Flashback running when I close the window** | On by default. The X hides Flashback near the clock so buffering continues; **Quit** in the tray menu exits. |
-| **Ghost Mode** | Off by default. No window, sounds, notifications or Discord presence; the tray icon stays. See [Ghost Mode](Ghost-Mode). |
+| **Ghost Mode** | Off by default. No window at launch, no sounds, no notifications and no Discord status; the replay buffer, shortcuts, voice controls and tray icon keep working. Turn it off here or from the tray menu. See [Ghost Mode](Ghost-Mode). |
 
 ## App updates
 
-Shows your installed version and update status, with **Check for updates** (or **Download** / **Restart and update** when a release is ready), **What's new** (the changelog), **Report a bug** (opens the support form with your version filled in) and, when needed, **Download installer**. See [[Installing and Updating|Installing-and-Updating]].
+Shows your installed version and update status, with **Check for updates** (or **Download** / **Restart and update** when a release is ready), **What's new** (the changelog), **Report a bug** (opens the support form with your version filled in), **Join the Flashback Discord** and, when needed, **Download installer**. See [[Installing and Updating|Installing-and-Updating]].
 
 ## Footer
 

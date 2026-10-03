@@ -22,7 +22,7 @@ A few rules sit behind that table:
 
 ### What "private" really means
 
-Only me and Friends aren't just labels. Their media is kept **off the public media host** and is served only through links that expire and are checked for each viewer. When you change a clip from a link or public visibility to Only me or Friends, Flashback moves its media off the public host, so the old direct media address stops working too.
+Only me and Friends aren't just labels. Their media is kept **off the public media host** and is served only through links that expire and are checked for each viewer. When you change a clip from a link or public visibility to Only me or Friends, Flashback moves its media off the public host, so the old direct media address stops working too. Narrowed clips move first; after a large batch change the last moves can take a few minutes, and the clip's page says the old media address keeps working until its move finishes.
 
 ## Upload and choose
 
@@ -40,6 +40,8 @@ When an upload finishes as Only me, the app says so: "Uploaded. Only you can see
 - **Many clips at once**: select several clips in the app, or use a game's group header (turn on **Group by game**) to change **every clip of that game**. On the web, the My clips page does the same, up to 50 clips per change.
 
 A change takes effect for pages and links straight away. Narrowing a clip (for example from Anyone with the link to Friends) stops its share link working for anyone who may no longer see it.
+
+Changing who can see clips, and making new links, have generous daily limits per account, counted per clip, so one account can't flood the service. Renaming a clip never counts. If you reach a limit, Flashback says "Try again tomorrow" and nothing is changed. See [[Reporting and Safety|Reporting-and-Safety#limits-that-keep-cloud-fair]].
 
 ### Create link
 
@@ -76,6 +78,7 @@ Friends and Public clips show your profile to the people who are allowed to see 
 
 - Every share link contains a long random identifier (at least 128 bits of randomness). Links aren't listed anywhere and can't be guessed.
 - Clip pages ask search engines not to index them. Search engines usually honor that, but no site can guarantee it.
+- Clip titles and game names drop invisible characters that change text direction, so a title or link preview can't read differently from what was saved.
 - Uploaded videos are served from a separate domain from the website and account pages.
 - A link to a clip that is Only me, or Friends when you aren't a signed-in friend, simply doesn't open.
 

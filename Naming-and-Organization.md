@@ -1,6 +1,6 @@
 # Naming and Organization
 
-Flashback names and files every clip and screenshot for you, using the game you were playing. You can change the folder, the names, the patterns and how games are recognized. This page explains the defaults, every option in **Settings > Naming & organization**, and how game recognition works.
+Flashback names and files every clip and screenshot for you, using the game you were playing. Pick a name style and a folder layout in **Settings > Naming & organization**, and a live preview shows the exact file name and folder your next capture gets. This page explains the defaults, every option, and how game recognition works.
 
 ## The default layout
 
@@ -26,8 +26,9 @@ Videos\Flashback\
 Flashback looks at the **foreground window on the display it's recording**, in windowed, borderless or fullscreen mode.
 
 1. Common game executables are recognized directly by name.
-2. Other fullscreen windows are recognized when their program lives in a known game installation folder (for example a game library folder from a launcher).
-3. Browsers, launchers, chat apps, Windows itself and Flashback are never treated as games.
+2. Other fullscreen windows are recognized when their program lives in a known game installation folder (for example a game library folder from a launcher). A game Flashback doesn't know by name uses its window or app name.
+3. Any program you gave a [[game profile|Per-Game-Profiles]] is recognized too, under the profile's name.
+4. Otherwise, browsers, launchers, chat apps, Windows itself and Flashback are never treated as games.
 
 Recognition reads only the game's file path. It never reads or touches the game's memory.
 
@@ -37,28 +38,60 @@ It checks continuously for the status display, and again at the moment you save,
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Detect games for capture names** | On | Uses the foreground game's name in capture names. Off: every capture uses the desktop label. |
-| **Create a separate folder for each game** | On | Sorts captures into a folder per game, plus the desktop folder. Off: everything goes straight into your clip folder. |
-| **Desktop label** | Desktop | The name used when no game is recognized. |
-| **Desktop folder** | Desktop | The folder for non-game captures when per-game folders are on. |
-| **Replay filename pattern** | `{game} {date} {time}` | How clips are named. |
-| **Screenshot filename pattern** | `{game} screenshot {date} {time}` | How screenshots are named. |
+| **Name captures after the game you're playing** | On | Uses the game in front on the recorded display. Off: every capture uses the desktop label. |
+| **File names** | **Game, date, time (default)** | A name preset, or **Custom pattern** to write your own. See below. |
+| **Folders** | **A folder for each game** | Where captures go inside your clip folder. See below. |
+| **PREVIEW** | | The exact file name and folder your next replay and screenshot will get, before you apply. |
+| **Customize names** | | Opens the name patterns, the desktop label and folder, and custom game names. |
+
+New replays and screenshots use your choices as soon as you apply. Existing captures aren't renamed or moved.
+
+### Name presets
+
+| Preset | Replay | Screenshot |
+|---|---|---|
+| **Game, date, time (default)** | `Elden Ring 2026-10-03 21-14-07.mp4` | `Elden Ring screenshot 2026-10-03 21-15-40.png` |
+| **Game - date, time** | `Elden Ring - 2026-10-03 21-14-07.mp4` | `Elden Ring - screenshot 2026-10-03 21-15-40.png` |
+| **Date, time - game** | `2026-10-03 21-14-07 - Elden Ring.mp4` (sorting by name lists captures in order) | `2026-10-03 21-15-40 - Elden Ring screenshot.png` |
+| **Game_timestamp, no spaces** | `Fortnite_20261003-211407.mp4` | `Fortnite_screenshot_20261003-211540.png` |
+
+### Folder layouts
+
+| Layout | Example |
+|---|---|
+| **A folder for each game** (default) | `Elden Ring\` and `Desktop\` for captures with no game |
+| **Game, then month** | `Elden Ring\2026-10\` |
+| **A folder for each month** | `2026-10\`, shared by every game |
+| **Everything in one folder** | Straight into your clip folder |
+
+Name and folder are independent, so you can keep game names in file names but use one flat folder, or the other way round. The Library and its game filter still find the game when a month folder sits below it.
+
+### Customize names
+
+**Customize names** holds the finer controls:
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Replay name pattern** | `{game} {date} {time}` | How clips are named. Pick name pieces from the list below the field, or type them. |
+| **Screenshot name pattern** | `{game} screenshot {date} {time}` | How screenshots are named. |
+| **Desktop label** | Desktop | The name used when no game is detected. |
+| **Desktop folder** | Desktop | The folder for captures with no game, when captures are sorted by game. |
 | **Custom game names** | (empty) | Your own names and folders for specific games. |
 
-The two switches are independent, so you can keep game names in filenames but use one flat folder, or the other way round.
+Editing a pattern switches **File names** to **Custom pattern**.
 
 ## Filename patterns
 
-Build a pattern from plain text and these tokens:
+Build a pattern from plain text and these pieces:
 
-| Token | Becomes | Example |
+| Piece | Becomes | Example |
 |---|---|---|
-| `{game}` | The game's display name, or your desktop label | `Elden Ring` |
-| `{process}` | The program's name without `.exe` | `eldenring` |
-| `{date}` | Date saved, year-month-day | `2026-10-03` |
-| `{time}` | Time saved, 24-hour with hyphens | `21-14-07` |
-| `{timestamp}` | Date and time together, compact | `20261003-211407` |
-| `{duration}` | Length in whole seconds | `30` |
+| `{game}` | The game's name, or your desktop label when no game is detected | `Elden Ring` |
+| `{process}` | The program's file name without `.exe` | `eldenring` |
+| `{date}` | The day it was saved, year-month-day | `2026-10-03` |
+| `{time}` | The time it was saved, hours-minutes-seconds | `21-14-07` |
+| `{timestamp}` | Date and time together without spaces | `20261003-211407` |
+| `{duration}` | The replay length in whole seconds (screenshots use 0) | `30` |
 
 Examples:
 
@@ -68,8 +101,9 @@ Examples:
 | `{timestamp} {game}` | `20261003-211407 Elden Ring.mp4` |
 | `{game} - {duration}s - {date}` | `Elden Ring - 30s - 2026-10-03.mp4` |
 
-The **PREVIEWS** area shows what your pattern produces before you apply it. Flashback checks the pattern first: an unknown token or a stray `{` or `}` is reported instead of saved. Characters Windows doesn't allow in file names are replaced with `-`, and very long names are shortened. If a file with the same name already exists, Flashback picks a new name rather than overwrite it.
+The **PREVIEW** shows what your pattern produces before you apply it. Flashback checks the pattern in plain language: an unknown piece or a stray `{` or `}` is an error that stops the save, and anything Flashback will adjust for you is explained as a note. Characters Windows doesn't allow in file names are replaced with `-`, and very long names are shortened. If a file with the same name already exists, Flashback picks a new name rather than overwrite it, and renaming a capture in the Library refuses a name another capture in that folder already uses.
 
+Dates and times follow your PC's time zone, including a change made while Flashback is running.
 ## Custom game names
 
 Use **Custom game names** to rename a game, give it a different folder, or name a game Flashback labels in a way you don't like. Write one rule per line:

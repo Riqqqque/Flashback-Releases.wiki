@@ -2,7 +2,7 @@
 
 Flashback Cloud is the optional, paid add-on that hosts the clips and screenshots you choose, so you can watch them anywhere, keep them to yourself, share them with friends, or send a link that previews in Discord. Everything else in Flashback stays free and works without an account.
 
-> Cloud opens with Flashback 0.8.0. The plans, prices and policies on [flashbk.gg](https://flashbk.gg/cloud) are the live, authoritative versions of what this page summarizes.
+> **Is Cloud open?** Flashback Cloud opens from its server, separately from app releases, and new accounts and uploads may open in stages. The **Cloud** tab in Flashback 0.8.0 shows where things stand, and until Cloud is open your clips simply stay on your PC. The plans, prices and policies on [flashbk.gg](https://flashbk.gg/cloud) are the live, authoritative versions of what this page summarizes.
 
 ## What stays free, and what Cloud adds
 
@@ -16,7 +16,28 @@ Flashback Cloud is the optional, paid add-on that hosts the clips and screenshot
 
 There is no free Cloud storage. Profiles, friends, the feed and reactions need a Cloud account but **no plan**; uploading needs a plan. See [[Cloud Plans and Billing|Cloud-Plans-and-Billing]].
 
+Every profile also has a short address, `flashbk.gg/<username>`, that leads to its full page at `flashbk.gg/u/<username>`.
+
 **"Where offered."** A few options, such as Google sign-in, **Public on my profile**, profiles visible to everyone, custom profile pictures and sharing screenshots with friends, switch on in stages after launch. Until one is available to you, the app and website simply don't offer it. Profiles and friends are available in the United States for now.
+
+## The Cloud tab
+
+Flashback 0.8.0 has a redesigned **Cloud** tab. It stays asleep until you open it: "Cloud is off until you open this page." Opening it only checks whether Cloud is open; nothing is uploaded.
+
+**Whether Cloud is open.** A label at the top says what Cloud offers right now, for example **Private preview** (new accounts and uploads aren't open yet), **Accounts available** (uploads paused for now) or **Cloud sharing available**. If Flashback can't reach Cloud, it says Cloud couldn't be checked and offers **Retry**. Whatever the label says, recording, screenshots, editing, overlays and the Library keep working without an account.
+
+**Signed out**, the tab explains Cloud and offers **Sign in**, which opens your browser. You must be 13 or older, and signing in asks you to accept the Terms and Privacy Policy. Nothing uploads automatically.
+
+**Signed in**, one scrolling page opens on a switcher with four sections, plus a status strip with your storage, clips, uploads and plan. Each usage figure has an (i) that explains how Cloud counts it.
+
+| Section | Shortcut | What's there |
+|---|---|---|
+| **Feed** | Ctrl+1 | What your friends shared with friends or publicly in the last 30 days. Before you have a profile, a short card walks you through picking a @username, adding a friend and sharing a first clip. |
+| **My clips** | Ctrl+2 | Every Cloud clip and screenshot you own. Search by name, game or tag (`#tag`, `game:valorant`), filter by game, visibility, type and upload date, sort, and see removable filter chips with a result count. Show rows or a grid, or **Group by game**. Select several clips to change their visibility or delete them together, and use **Search friends' clips** to search what friends shared. |
+| **Friends** | Ctrl+3 | Add a friend by @username, answer requests, see requests you sent, your friends, and the people you blocked. |
+| **Account** | Ctrl+4 | **Plan and usage**: your plan, **Manage billing**, the plans, and Storage, Cloud clips, Daily upload and Max file size. **Uploads**: the upload queue, then **Automatic and voice uploads**. **Your data**: **Export my data** and the legal pages. **Danger zone**: **Sign out** and **Delete Cloud account…** |
+
+Your profile card has **Edit profile**, **View on web**, and a **...** menu with **Change picture**, **Collections** and **Copy profile link**. See [[Profiles and Friends|Profiles-and-Friends]].
 
 ## Your original never moves
 
@@ -76,7 +97,7 @@ Cloud is built so you never pay for it in game performance:
 | Upload automatically or by voice | [Automatic and Voice Uploads](Automatic-and-Voice-Uploads) |
 | Make a profile, add friends, see the feed | [Profiles and Friends](Profiles-and-Friends) |
 | Watch clips on my phone | [Watching on the Web and Phone](Watching-on-the-Web-and-Phone) |
-| Export my data, sign out, delete my account | [Cloud Account and Data](Cloud-Account-and-Data) |
+| Export my data, sign out, delete or restore my account | [Cloud Account and Data](Cloud-Account-and-Data) |
 | Report a clip or block someone | [Reporting and Safety](Reporting-and-Safety) |
 
 Related pages: [[Privacy]] · [[Security]] · [[Cloud Plans and Billing|Cloud-Plans-and-Billing]] · [[Sharing and Visibility|Sharing-and-Visibility]]

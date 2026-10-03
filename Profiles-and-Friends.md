@@ -24,7 +24,7 @@ Flashback 0.8 adds optional profiles, friends, a friends' feed, reactions, pinne
 
 You can start from either place:
 
-- **In the app**: Cloud tab > **Pick a @username**.
+- **In the app**: Cloud tab > **Make your profile** > **Pick a @username**. A live preview shows what friends will see.
 - **On the web**: sign in at [flashbk.gg/account](https://flashbk.gg/account) and choose **Make a profile**.
 
 You'll be asked to accept the current Terms and Privacy Policy if you haven't already. Then fill in:
@@ -34,7 +34,7 @@ You'll be asked to accept the current Terms and Privacy Policy if you haven't al
 | **@username** | Required. See [Usernames](#usernames). |
 | **Display name** | Optional, up to 32 characters. Pre-filled from Discord or Google, but nothing is published until you save. Without one, people see your @username. |
 | **Bio** | Optional, up to 160 characters and 3 line breaks. Shown as plain text; links aren't clickable. |
-| **Picture** | A copy of your Discord (or Google) picture by default, or no picture. Where offered, you can upload your own: PNG or JPEG, up to 2 MB and at least 64 pixels on each side, with location and other hidden details removed. |
+| **Picture** | A copy of your Discord (or Google) picture by default, or no picture. Where offered, you can upload your own: PNG or JPEG, up to 2 MB and at least 64 pixels on each side, with location and other hidden details removed. Cloud may store it as a smaller copy. |
 | **Who can see my profile** | Friends (default), Anyone signed in to Flashback, or Everyone (where offered). See below. |
 
 Making a profile doesn't change any clip. Your clips keep the visibility they already have.
@@ -42,7 +42,7 @@ Making a profile doesn't change any clip. Your clips keep the visibility they al
 ## Usernames
 
 - **3 to 20 characters**: lowercase letters, numbers, dots and underscores. Dots and underscores go between letters or numbers.
-- **Unique.** Some names are reserved or filtered; if yours is taken or refused, the form tells you it isn't available.
+- **Unique.** Some names are reserved or filtered; if yours is taken or refused, the form tells you it isn't available. Names the website itself uses (such as `faq` or `support`), names that sound official, and names that look like files (such as `sitemap.xml`) can't be usernames, so a profile link can never pose as a Flashback page.
 - **Change it at most once every 7 days.**
 - After a change, **your old name is held for you for 30 days**, then released for others.
 - **An old username never points to your new one.** `flashbk.gg/u/<old-name>` looks exactly like a name that doesn't exist, so a rename really does shake off people who only knew the old name.
@@ -52,6 +52,8 @@ People add you by your @username. Your profile address is:
 ```
 https://flashbk.gg/u/<username>
 ```
+
+The short form `flashbk.gg/<username>` (or `flashbk.gg/@username`) takes people to the same page, so it's easy to say out loud or type. Capital letters and an `@` don't matter: `flashbk.gg/u/Nova.GG` and `flashbk.gg/u/@nova.gg` both lead to `flashbk.gg/u/nova.gg`, the one address every profile has. **Copy profile link** in the app copies the full address.
 
 ## Who can see your profile
 
@@ -64,6 +66,8 @@ Your **profile header** is your picture, display name, @username and bio. Who se
 | **Everyone, including people who aren't signed in** (where offered) | Also visitors who aren't signed in |
 
 Anyone else who looks up your @username sees only the handle and an **Add friend** button: no picture, name, bio or clips.
+
+A profile set to **Everyone** shows a link preview, with its name, bio and a picture, when the link is pasted into a chat app. Other profiles show no preview.
 
 Your profile setting decides who sees *you*. Each clip's own visibility decides who sees *that clip*. A profile never shows a clip to someone the clip's visibility doesn't allow. See [[Sharing and Visibility|Sharing-and-Visibility]].
 
@@ -78,7 +82,7 @@ Your profile setting decides who sees *you*. Each clip's own visibility decides 
 
 Clips set to Only me never appear, and link-only clips (Anyone with the link) aren't listed on your profile.
 
-In the app, the Cloud tab has **My clips**, **Feed** and **Friends** sections. Your **Profile** card has **Edit profile** and **View on web**, which opens your page in the browser. Turn on **Group by game** to group your Cloud clips the same way your profile does.
+In the app, the Cloud tab has **Feed**, **My clips**, **Friends** and **Account** sections (Ctrl+1 to Ctrl+4). Your profile card shows what friends see, with **Edit profile**, **View on web** (opens your page in the browser), and a **...** menu with **Change picture**, **Collections** and **Copy profile link**. Turn on **Group by game** in My clips to group your Cloud clips the same way your profile does. See [[Flashback Cloud|Flashback-Cloud#the-cloud-tab]].
 
 ## Friends
 
@@ -111,7 +115,7 @@ Signed-in viewers can react to clips that show who posted them, with a fixed set
 
 ### Views
 
-- Views are counted on a clip's page, **at most once per visitor per clip per day**. Your own views don't count.
+- Views are counted on a clip's page, **at most once per visitor per clip per day**. Your own views don't count, and a clip only counts so many signed-in views a day, so throwaway accounts can't inflate it. The page still opens either way.
 - You always see your clips' counts. Others see a count only on clips that show who posted them.
 - View counts are **approximate**, aren't filtered for fraud, and have no monetary or other value.
 
@@ -124,7 +128,7 @@ Signed-in viewers can react to clips that show who posted them, with a fixed set
 - **A collection never widens a clip's audience.** Inside a collection, each viewer sees only the clips they could already see.
 - A collection with nothing visible to a viewer is hidden from them.
 
-Collections are edited on the web at [flashbk.gg/account/collections](https://flashbk.gg/account/collections). The app's Profile card links there. A deleted clip drops out of pins and collections automatically.
+Collections are edited on the web at [flashbk.gg/account/collections](https://flashbk.gg/account/collections). **Collections** in the app's profile card menu links there. A deleted clip drops out of pins and collections automatically.
 
 ## Tags and search
 
