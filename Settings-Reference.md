@@ -34,18 +34,19 @@ Four one-click presets: **Competitive**, **Balanced** (default), **Quality** and
 | **Smart replay length** | A longer **Double-tap** length for a quick double press of the save shortcut. |
 | **Video quality** | The bitrate, 4 to 100 Mbps, with a size estimate. |
 | **Show the mouse pointer in recordings** | On by default. |
-| **Use a profile for this game** | Shown while a recognized game is in front: gives that game its own **Quality** preset and replay length. **Remove this game** and **Clear all** manage saved profiles. |
-| **Saved profiles** / **Add game or app** | Every saved profile, with an on/off switch, a summary of what it changes, and **Edit** and **Remove**. **Add game or app** makes a profile for any program, recognized or not, with its own quality, replay length, game audio, microphone and mouse pointer. See [Per-Game Profiles](Per-Game-Profiles). |
+| **PER-GAME PROFILES** | The box that holds the controls below. Its top line shows the game in front, and a badge counts saved profiles and how many are on. |
+| **Use a profile for this game** | Shown while a recognized game is in front: gives that game its own **Quality** preset and replay length. **Remove profile** deletes that game's profile so it uses your main settings again. |
+| **Saved profiles** / **Add game or app** | Every saved profile, with an on/off switch, a summary of what it changes, and **Edit** and **Remove**. **Add game or app** makes a profile for any program, recognized or not, with its own quality, replay length, game audio, microphone and mouse pointer. **Clear all**, beside it, removes every profile after you confirm. See [Per-Game Profiles](Per-Game-Profiles). |
 
 ## Naming & organization
 
 | Control | What it does |
 |---|---|
-| **Name captures after the game you're playing** | On by default. Uses the game in front on the recorded display. A game Flashback doesn't know uses its window or app name; anything else uses the desktop label. |
+| **Name captures after the game you're playing** | On by default. Uses the game in front on the recorded display. Well-known games and games installed through Steam, Epic, Riot, Xbox, Battle.net, GOG, EA or Ubisoft are named automatically; anything else uses the desktop label unless it has a per-game profile. |
 | **File names** | A name preset: **Game, date, time (default)**, **Game - date, time**, **Date, time - game** or **Game_timestamp, no spaces**, or **Custom pattern**. |
 | **Folders** | **A folder for each game** (default), **Game, then month**, **A folder for each month** or **Everything in one folder**. |
 | **PREVIEW** | The exact file name and folder your next replay and screenshot will get. |
-| **Customize names** | Opens the **Replay name pattern** and **Screenshot name pattern** (with a picker for the name pieces), the **Desktop label** and **Desktop folder**, and **Custom game names**: one rule per line, such as `cs2 = Counter-Strike 2 \| CS2 Clips`. |
+| **Customize names** | Opens the **Replay name pattern** and **Screenshot name pattern** (with a picker for the name pieces), the **Desktop label** and **Desktop folder**, and **Custom game names**: one rule per line, such as `cs2 = Counter-Strike 2 \| CS2 Clips`, which renames a game Flashback already detects. |
 
 See [[Naming and Organization|Naming-and-Organization]].
 
@@ -71,9 +72,9 @@ See [[Privacy]].
 | Control | What it does |
 |---|---|
 | **Record game and desktop audio** | On by default. Records audio playing through the device under **Record audio from**. |
-| **Record audio from** | **Default output (follows Windows)**, or a specific speaker or headset to always record. A chosen device that's unplugged falls back to the default output until it's back. |
+| **Record audio from** | **Default output (follows Windows)**, or a specific speaker or headset to always record. A chosen device that's unplugged stays selected, shows as not connected, and Flashback records the default output until it's back. |
 | **Include my microphone** | Off by default. |
-| **Microphone** | A specific microphone, or **Default microphone** to follow Windows. |
+| **Microphone** | A specific microphone, or **Default microphone** to follow Windows. A chosen microphone that's unplugged stays selected and shows as not connected. |
 | **Add editable audio tracks** | On by default. Keeps the Flashback mix and adds a separate Game and desktop track, plus a Microphone track when the microphone is on. Works without a microphone. |
 | **Audio to leave out** | Any combination of **Discord**, **Spotify** and **Browser**, with editable tracks on. The microphone is optional. |
 

@@ -80,6 +80,7 @@ Right-click the Flashback icon near the Windows clock:
 | Up / Down | Choose the start handle, end handle or preview position |
 | Left / Right | Move it in small steps |
 | Shift + Left / Right | Move it one second at a time |
+| Alt+Up / Alt+Down | In **MONTAGE CLIPS**, move the selected clip earlier or later in the montage |
 
 ### Fullscreen player
 

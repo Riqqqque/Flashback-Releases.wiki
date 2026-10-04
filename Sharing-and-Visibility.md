@@ -36,7 +36,7 @@ When an upload finishes as Only me, the app says so: "Uploaded. Only you can see
 
 ## Change who can see a clip
 
-- **One clip**: in the Cloud tab, choose **Set visibility...** on the clip, or open the clip's page under `flashbk.gg/account/clips` on the web.
+- **One clip**: in the Cloud tab's **My clips**, click the clip's visibility chip or choose **Visibility…** from its **...** menu, or open the clip's page under `flashbk.gg/account/clips` on the web.
 - **Many clips at once**: select several clips in the app, or use a game's group header (turn on **Group by game**) to change **every clip of that game**. On the web, the My clips page does the same, up to 50 clips per change.
 
 A change takes effect for pages and links straight away. Narrowing a clip (for example from Anyone with the link to Friends) stops its share link working for anyone who may no longer see it.

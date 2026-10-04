@@ -72,6 +72,8 @@ Because the rules match Flashback Cloud's, a tag you keep on your PC uploads unc
 
 ## Actions on one capture
 
+Point at a capture's thumbnail and a play mark appears (an open mark on screenshots). Click the thumbnail to play the clip or open the screenshot. In selection mode the mark is hidden, so a click selects instead.
+
 Hover a capture to see **Play clip** (or **Open screenshot**), **Edit clip** (or **Edit screenshot**) and **Upload to Cloud**. The **...** button opens the rest:
 
 | Action | What it does |
@@ -85,7 +87,7 @@ Hover a capture to see **Play clip** (or **Open screenshot**), **Edit clip** (or
 | **Copy file path** | Copies the full path, ready to paste. |
 | **Delete capture** | Permanently deletes the file. |
 
-**Play clip** and **Open screenshot** open the file in your default Windows app. **Edit clip** opens the video in the Editor to trim it, watch it fullscreen or make a Discord copy. **Edit screenshot** opens the crop editor.
+**Play clip** and **Open screenshot** open the file in your default Windows app. **Edit clip** opens the video in the Editor's Trim mode, even if you used Montage last, to trim it, watch it fullscreen or make a Discord copy. **Edit screenshot** opens the crop editor.
 
 ## Work with several captures
 

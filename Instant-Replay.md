@@ -22,6 +22,8 @@ Saving doesn't re-encode the video. Flashback joins the pieces it already encode
 
 After a save you'll hear the clip sound (if sounds are on) and see a **Clip saved** notification. Click the notification to open File Explorer with the new file already selected. The clip also appears at the top of the **Library** and in **Recent clips** on the Replay tab.
 
+Each **Recent clips** card works like a Library card. Point at the thumbnail for a play mark and click it to play the clip. The buttons below are **Play clip**, then **Edit clip**, which opens the clip in the Editor's Trim mode, then **...** with the same menu as the [[Library]].
+
 ### If you press save twice quickly
 
 A save you press while the previous clip is still being written waits its turn. It isn't dropped. The same is true if Flashback is in the middle of restarting its capture process: the save waits for that to finish rather than failing.

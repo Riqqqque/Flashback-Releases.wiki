@@ -31,7 +31,7 @@ This repository hosts Flashback's official installers, their SHA-256 checksums a
 - **Clean microphone audio.** The static on voice in clips from 0.7.22 to 0.7.41 is fixed, and Flashback warns you when your microphone itself keeps dropping audio, with a **Microphone continuity** line in Capture health. See [[Troubleshooting Audio|Troubleshooting-Audio#my-microphone-drops-out-or-crackles]].
 - **Profiles for any game or app**, with their own quality, replay length, audio and pointer, listed in Settings. See [[Per-Game Profiles|Per-Game-Profiles]].
 - **Name presets and folder layouts** with a live preview of the exact file name and folder. See [[Naming and Organization|Naming-and-Organization]].
-- **The Editor opens clips from your library**, and **Montage** joins 2 to 20 clips through the same picker. See [[Editor and Montage|Editor-and-Montage]].
+- **The Editor opens clips from your library**, and **Montage** joins 2 to 20 clips through the same picker, with per-clip sound, a music track, fades and optional crossfades. See [[Editor and Montage|Editor-and-Montage]].
 - **A redesigned Cloud tab** with Feed, My clips, Friends and Account, profile links at `flashbk.gg/<username>`, and account deletion you can undo for seven days. See [[Flashback Cloud|Flashback-Cloud]].
 - **A one-step installer** with a real install screen and no Visual C++ prompt, about 105 MB. See [[Installing and Updating|Installing-and-Updating]].
 - Plus keycap shortcut fields, a Ghost Mode switch in the tray, overlay changes without a buffer restart, Discord status settings that say plainly who sees your status and its **Get Flashback** link, and Flashback on .NET 10 with its own trimmed FFmpeg build.

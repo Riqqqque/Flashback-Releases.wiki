@@ -32,11 +32,12 @@ You have two good options.
 
 In the Library, choose **Compress for Discord** from a clip's **...** menu, or use **Make Discord copy** in the Editor. Flashback makes a copy that fits the upload limit you choose and re-encodes it smaller if the first pass is still too big:
 
-| Discord account | Size target |
+| Discord account or server | Size target |
 |---|---|
-| Free | 10 MB |
-| Nitro Basic | 50 MB |
-| Nitro | 500 MB |
+| Free (default) | 20 MB |
+| Nitro Basic, or a server at Boost Level 2 | 50 MB |
+| A server at Boost Level 3 | 100 MB |
+| Nitro | 1 GB |
 
 The original clip is never changed. Exports run at below-normal priority, so you can keep playing while it finishes, and closing the window lets it finish in the tray.
 

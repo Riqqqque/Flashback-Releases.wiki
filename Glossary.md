@@ -126,7 +126,7 @@ Microsoft's code-signing service. Flashback's installers and program files are s
 Whether a microphone delivered its audio without dropouts. Flashback counts the dropouts the device and Windows report, warns you when they repeat, and lists them for each clip in Capture health. See [[Audio]].
 
 **Montage**
-A single MP4 made by joining 2 to 20 of your clips, new in 0.8. Made entirely on your PC.
+A single MP4 made by joining 2 to 20 of your clips, new in 0.8, with optional music, fades and crossfades. Made entirely on your PC.
 
 **NVENC**
 NVIDIA's hardware video encoder. On compatible NVIDIA H.264, Flashback keeps one encoder alive across segment rollovers.

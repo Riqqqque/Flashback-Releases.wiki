@@ -79,9 +79,19 @@ Subscribe again before the removal date to keep your Cloud clips. Deleted Cloud 
 
 ## Change plans
 
-To move to a different plan, cancel the current one and choose the new plan after the paid month ends, before the removal date.
+If you have a plan, switch to another one from the plan cards in the **Cloud** tab. A larger plan's card offers **Upgrade to** that plan, such as **Upgrade to Creator**, and a smaller one offers **Switch to**, such as **Switch to Plus**. Before anything changes, a confirmation explains what happens to your plan and your bill and shows the new plan's renewal terms, which you agree to with a checkbox.
 
-If you move to a smaller plan and your Cloud clips use more storage than it includes, uploads pause. Thirty days later the oldest Cloud clips beyond the new plan's storage are permanently deleted, unless you delete some yourself or choose a larger plan first. The app shows the date in advance.
+- **A larger plan starts at once.** The prorated difference for the rest of your current billing period is charged straight away, plus any tax, to your saved payment method. If that payment doesn't go through, your plan doesn't change. After that, the new plan renews at its own price.
+- **A smaller plan also starts at once,** and nothing is charged that day. The unused time on your old plan becomes a credit that comes off your next bills.
+- **A smaller plan has to fit what you keep in Cloud.** If your Cloud clips use more storage, or you have more clips, than the smaller plan allows, the switch is refused and the card shows the numbers. Delete some Cloud clips first, then switch.
+
+Switching isn't available while:
+
+- **a payment has failed**: the card offers **Update card**, which opens **Manage billing**,
+- **your plan is set to end**: the card offers **Renew to switch**, so you can turn renewal back on in **Manage billing** first, or choose a new plan after it ends,
+- **your subscription is paused**: the card offers **Resume in Billing**.
+
+If you choose a smaller plan after your plan has ended and your Cloud clips use more storage than it includes, uploads pause. Thirty days later the oldest Cloud clips beyond the new plan's storage are permanently deleted, unless you delete some yourself or choose a larger plan first. The app shows the date in advance.
 
 ### Complimentary plans
 

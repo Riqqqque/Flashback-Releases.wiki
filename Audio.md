@@ -44,7 +44,7 @@ While recording, the separate tracks are kept as temporary files inside Flashbac
 
 The list refreshes each time you open it, so a headset you plug in after Flashback started shows up without a restart.
 
-If the device you chose is unplugged, Flashback records the Windows default output instead and says so, in Settings ("This device isn't connected. Flashback records the Windows default output until it's back.") and on the Replay tab. When the device comes back, Flashback switches back at the next segment boundary while no game is in front, so turning a headset back on mid-match doesn't empty your replay. A device that disappears switches straight away, since it has already stopped recording.
+If the device you chose is unplugged, it stays selected and shows its name with "· not connected" and a warning mark, for example "Headphones (USB DAC) · not connected". A device Flashback hasn't seen while it's been running shows as "Saved output device · not connected". Meanwhile Flashback records the Windows default output and says so, in Settings ("This device isn't connected. Flashback records the Windows default output until it's back.") and on the Replay tab. When the device comes back, Flashback switches back at the next segment boundary while no game is in front, so turning a headset back on mid-match doesn't empty your replay. A device that disappears switches straight away, since it has already stopped recording.
 
 ### Switching devices while you record
 
@@ -55,9 +55,9 @@ With editable tracks on, if you switch or unplug the Windows default headset or 
 1. Turn on **Include my microphone**.
 2. Under **Microphone**, choose a specific mic, or **Default microphone** to follow whatever Windows uses as its default input.
 
-If the mic you chose isn't plugged in, it stays selected and shows as not connected ("Clips won't include it until it's back"), rather than Flashback quietly switching to a different one. Plug it back in and it's used again.
+If the mic you chose isn't plugged in, it stays selected and shows its name with "· not connected" and a warning mark ("This microphone isn't connected. Clips won't include it until it's back."), rather than Flashback quietly switching to a different one. Plug it back in and it's used again.
 
-The microphone for [[voice commands|Voice-Commands]] is chosen separately, under **Listening microphone**, so you can record one mic and give commands on another.
+The microphone for [[voice commands|Voice-Commands]] is chosen separately, under **Listening microphone**, so you can record one mic and give commands on another. It keeps an unplugged choice the same way.
 
 ## Clean microphone audio
 

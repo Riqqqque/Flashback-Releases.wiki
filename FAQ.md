@@ -24,7 +24,7 @@ No. The buffer can run all the time and record the desktop. When a recognized ga
 Yes. The screenshot shortcut (**Ctrl+Shift+F11** by default) is separate from Save replay. Screenshots save as PNG files with the same game-aware folders and naming as clips. See [[Screenshots]].
 
 **Is Flashback open source? Where's the code?**
-The app's source code isn't public. This repository hosts the official installers, their checksums and this wiki. The complete corresponding source of the FFmpeg build Flashback bundles is published in this repository's Releases, and the licenses of everything Flashback ships are on [[Third-Party Software|Third-Party-Software]].
+The app's source code isn't public. This repository hosts the official installers, their checksums and this wiki. Flashback is proprietary software, free to download and use under the `LICENSE` in the Flashback-Releases repository and the [Flashback Terms](https://flashbk.gg/terms). The complete corresponding source of the FFmpeg build Flashback bundles is published in this repository's Releases, and the licenses of everything Flashback ships are on [[Third-Party Software|Third-Party-Software]].
 
 ## Recording
 
@@ -56,7 +56,7 @@ Yes. By default it follows your game to the monitor it's on, and names and files
 Yes, if you turn them on in **Settings > Voice controls**. Say "Flashback clip", "Flashback save" or "Flashback screenshot" (optionally starting with "Hey"). With Cloud, "Flashback upload" saves a clip and queues it for upload, once you turn that on in the Cloud tab. Recognition runs offline on your PC, and your voice is never stored or uploaded. See [[Voice Commands|Voice-Commands]].
 
 **Can I trim a clip without another editor?**
-Yes. Click **Edit clip** (the pencil) on a clip, or **Choose from library** in the Editor to search your clips by name, game or tag, then set exact start and end points, preview, and save beside the original or anywhere you like. The original is never changed. You can also make Discord-sized copies and, in 0.8, join 2 to 20 clips into a montage, adding them through the same library picker. See [[Editor and Montage|Editor-and-Montage]].
+Yes. Click **Edit clip** (the pencil) on a clip, or **Choose from library** in the Editor to search your clips by name, game or tag, then set exact start and end points, preview, and save beside the original or anywhere you like. The original is never changed. You can also make Discord-sized copies and, in 0.8, join 2 to 20 clips into a montage, adding them through the same library picker, with per-clip volume, a music track, fades and optional crossfades. See [[Editor and Montage|Editor-and-Montage]].
 
 **How do per-game profiles work?**
 In **Settings > Video**, choose **Add game or app**, then pick an open program, browse to its `.exe`, or type its file name. It doesn't need to be a game Flashback recognizes. Each profile can have its own quality preset, replay length, game audio, microphone and mouse pointer, and Settings lists every profile with an on/off switch, a summary, and edit and remove buttons. A profile applies while its program is in front on the recorded display, and a profiled browser, launcher or chat app never takes over from a game that's still running. See [[Per-Game Profiles|Per-Game-Profiles]].
@@ -122,7 +122,7 @@ Yes, for anything shared as **Anyone with the link** and clips that are **Public
 Yes. Choose **Upload to Cloud** on a screenshot. It uploads as PNG or JPEG with text notes, EXIF and XMP camera and location data, and timestamps removed from the uploaded copy; the image itself isn't re-encoded. Each screenshot can be up to 64 MB and 7680×4320 pixels.
 
 **Can I switch to a bigger or smaller plan mid-month?**
-Not mid-month. Cancel in **Manage billing**, then choose the new plan after your paid month ends and before the removal date the app shows. See [[Cloud Plans and Billing|Cloud-Plans-and-Billing#change-plans]].
+Yes, from the plan cards in the Cloud tab. A larger plan starts at once and you pay the prorated difference for the rest of the billing period right away; if that payment fails, your plan stays as it was. A smaller plan also starts at once, and the unused time becomes a credit on your next bills, as long as your Cloud clips fit in it. Switching isn't available while a payment has failed, your plan is set to end or the subscription is paused. See [[Cloud Plans and Billing|Cloud-Plans-and-Billing#change-plans]].
 
 **I have a complimentary plan. Can I pay for a bigger one?**
 Yes. Choose the same plan or a larger one in the Cloud tab and check out as usual. The complimentary plan ends when the payment goes through and doesn't come back if you cancel later.

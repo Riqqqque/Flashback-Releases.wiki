@@ -10,7 +10,7 @@ Flashback has a built-in editor for the jobs you actually do with game clips: cu
 
 The Editor has two modes at the top: **Trim** (one clip, or a Discord-ready copy) and **Montage** (several clips joined into one). In Trim mode there are four ways in:
 
-- In the **Library**, click **Edit clip** on any video.
+- In the **Library**, or under **Recent clips** on the Replay tab, click **Edit clip** on any video. It always opens in Trim mode, even if you used Montage last.
 - Open the **Editor** tab and click **Choose from library** to pick one of your Flashback clips.
 - Click **Open file** to choose any **MP4, M4V, MOV, MKV or WebM** file on your PC, so you can trim files that didn't come from Flashback too.
 - Drag a video onto the Editor.
@@ -67,28 +67,29 @@ If the clip was saved with the [[input overlay|Overlays]] on, the **INPUT OVERLA
 
 Discord caps upload sizes, and a 1440p clip rarely fits. The **DISCORD COPY** section makes a separate MP4 that does.
 
-1. Pick the **UPLOAD LIMIT** that matches your account:
+1. Pick the **UPLOAD LIMIT** that matches your account or the server you're posting in:
 
    | Target | Limit |
    |---|---|
-   | Discord Free | 10 MB |
-   | Nitro Basic | 50 MB |
-   | Discord Nitro | 500 MB |
+   | Discord Free (default) | 20 MB |
+   | Nitro Basic | 50 MB, which also fits servers at Boost Level 2 |
+   | Boost Level 3 server | 100 MB, for everyone in a server at Boost Level 3 |
+   | Discord Nitro | 1 GB |
 
 2. Pick a **VIDEO FORMAT**:
    - **H.264 compatibility**: best playback support across Discord and Windows.
    - **Smaller file**: uses hardware AV1 or HEVC when your GPU and Flashback's FFmpeg confirm a working encoder, and falls back safely when they don't.
 3. Click **Make Discord copy**, or **Choose destination...** to pick where it goes.
 
-The copy is named `<clip name> - Discord 10 MB.mp4` (or 50 MB / 500 MB) and saved next to the original. It uses your trim selection, so trim first if you only want part of the clip.
+The copy is named `<clip name> - Discord 20 MB.mp4` (or 50 MB, 100 MB or 1 GB) and saved next to the original. It uses your trim selection, so trim first if you only want part of the clip. The card tells you what to expect, for example "Keeps the copy under 20 MB with ...".
 
-If the clip already fits and nothing needs changing, Flashback copies it at original quality instead of re-encoding. If the first encode comes out over the limit, Flashback encodes it again at a smaller size. The **Compress for Discord** item in the Library's **...** menu does the same job in one step.
+Copies aim about 2% under the limit, so a Free copy comes out at no more than 19.6 MB and still uploads if Discord counts a little differently. If the clip already fits with that margin and nothing needs changing, Flashback copies it at original quality instead of re-encoding. A clip that's just under the limit, inside that 2% margin, is re-encoded instead. If the first encode comes out over the target, Flashback encodes it again at a smaller size. The **Compress for Discord** item in the Library's **...** menu does the same job in one step.
 
 Want a link instead of a file? Upload the clip to Flashback Cloud and share the link; it previews in Discord. See [[Sharing and Visibility|Sharing-and-Visibility]].
 
 ## Montages
 
-A montage joins several clips into one MP4, in the order you choose, with each clip trimmed the way you want. It's made entirely on your PC.
+A montage joins several clips into one MP4, in the order you choose, with each clip trimmed the way you want. You can set each clip's sound, put a song under the whole thing, fade in and out, and blend clips together. It's made entirely on your PC.
 
 ### Start a montage
 
@@ -100,10 +101,23 @@ A montage joins several clips into one MP4, in the order you choose, with each c
 
 | Step | How |
 |---|---|
-| Order | Drag clips in **MONTAGE CLIPS**, or use **Move up** and **Move down**. Clips play in list order. |
+| Order | Drag clips in **MONTAGE CLIPS**; a line shows where the clip will land. Or use **Move up** and **Move down**, or select a clip and press **Alt+Up** or **Alt+Down**. Clips play in list order. |
 | Trim each clip | Select a clip, then drag the handles under **CLIP TRIM**. **IN** and **OUT** move by 0.1 seconds; **Reset trim** uses the whole clip. The same timeline keys as the trim editor work here. |
+| Clip sound | Under the trim, **CLIP SOUND** sets the selected clip's own volume from 0 to 200% (100% is as recorded), and **Mute** leaves its sound out. The clip list shows **muted** or the volume next to each clip you changed. |
 | Preview | **Preview clip** plays the selected clip's trimmed part. |
-| Remove | **Remove from montage** on one clip, or **Clear montage** for all of them. |
+| Remove | **Remove from montage** on one clip, or **Clear montage** for all of them, song included. |
+
+### Music and fades
+
+The **MUSIC AND FADES** card puts a song under the montage and sets how it starts, ends and moves from clip to clip.
+
+- **Add music** picks a song in **MP3, M4A, AAC, WAV, FLAC, OGG or Opus**. **Change song** swaps it, and the X beside the song (**Remove the music**) takes it out.
+- **MUSIC VOLUME** sets how loud the song is under the clips' own sound, from 0 to 200%.
+- **START THE SONG AT** skips the song's intro.
+- **MUSIC FADE IN** and **MUSIC FADE OUT** fade the song itself, up to 5 seconds each.
+- The song is always cut where the montage ends. If it's shorter than the montage, choose **Loop** to play it again from the start, or **Play once** to let it stop (with its fade out, if you set one) while the clips' own sound goes on.
+- **FADE IN FROM BLACK** and **FADE OUT TO BLACK** fade the picture and all sound together at the start and end, up to 5 seconds each.
+- **BETWEEN CLIPS** chooses a crossfade: **Off** (a straight cut, the default), **Short · 0.2 s**, **Medium · 0.5 s** or **Long · 1 s**. A crossfade blends picture and sound from one clip into the next. Each one shortens the montage by its length, and it never takes more than half of the shortest clip.
 
 ### Limits and options
 
@@ -119,6 +133,7 @@ A montage joins several clips into one MP4, in the order you choose, with each c
 Click **Export montage**. Progress shows as it goes, and **Cancel export** stops it cleanly.
 
 - The montage is saved as `Montage <date> <time>.mp4`, for example `Montage 2026-10-03 21-30-12.mp4`, and appears in your Library. If every clip is from the same game, it goes into that game's folder. Otherwise it goes into a **Montages** folder inside your clip folder.
+- With a song, the MP4 has three audio tracks: **Flashback mix** (the default track most players play, also used by Discord copies and Cloud uploads), **Clip audio** and **Music**, so you can rebalance the song in a video editor later. Without a song it has one audio track.
 - It's written as a partial file and moved into place only when finished.
 - It runs at below-normal priority with Flashback's bundled FFmpeg. Nothing goes to the cloud.
 - It keeps running if you close the window.

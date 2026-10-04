@@ -25,10 +25,10 @@ Videos\Flashback\
 
 Flashback looks at the **foreground window on the display it's recording**, in windowed, borderless or fullscreen mode.
 
-1. Common game executables are recognized directly by name.
-2. Other fullscreen windows are recognized when their program lives in a known game installation folder (for example a game library folder from a launcher). A game Flashback doesn't know by name uses its window or app name.
+1. Well-known games are recognized directly by their program name.
+2. Games installed through Steam, Epic, Riot, Xbox, Battle.net, GOG, EA or Ubisoft, or in a folder named `Games`, are recognized by where they're installed, and named after the game's app name or window title.
 3. Any program you gave a [[game profile|Per-Game-Profiles]] is recognized too, under the profile's name.
-4. Otherwise, browsers, launchers, chat apps, Windows itself and Flashback are never treated as games.
+4. Everything else gets the desktop label, including a game installed somewhere else. To name one of those, give it a per-game profile. Without a profile, browsers, launchers and chat apps are never treated as games, and Windows itself and Flashback never are.
 
 Recognition reads only the game's file path. It never reads or touches the game's memory.
 
@@ -38,7 +38,7 @@ It checks continuously for the status display, and again at the moment you save,
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Name captures after the game you're playing** | On | Uses the game in front on the recorded display. Off: every capture uses the desktop label. |
+| **Name captures after the game you're playing** | On | Uses the game in front on the recorded display, for the games described above. Off: every capture uses the desktop label. |
 | **File names** | **Game, date, time (default)** | A name preset, or **Custom pattern** to write your own. See below. |
 | **Folders** | **A folder for each game** | Where captures go inside your clip folder. See below. |
 | **PREVIEW** | | The exact file name and folder your next replay and screenshot will get, before you apply. |
@@ -106,7 +106,9 @@ The **PREVIEW** shows what your pattern produces before you apply it. Flashback 
 Dates and times follow your PC's time zone, including a change made while Flashback is running.
 ## Custom game names
 
-Use **Custom game names** to rename a game, give it a different folder, or name a game Flashback labels in a way you don't like. Write one rule per line:
+Use **Custom game names** to rename a game, give it a different folder, or name a game Flashback labels in a way you don't like. A rule only renames a game Flashback already detects; a line for a program it doesn't detect never takes effect. To name one of those, give it a [[per-game profile|Per-Game-Profiles]] instead. While **Name captures after the game you're playing** is off, the box is greyed out.
+
+Write one rule per line:
 
 ```
 process name = display name | folder name

@@ -47,12 +47,13 @@ A few things to know:
 
 The program in front on the recorded display decides the folder and filename, whether it's windowed, borderless or fullscreen.
 
-- Common game executables are recognized directly.
-- Other fullscreen programs count as games when they run from a known game installation folder.
-- Browsers, launchers, chat apps, the Windows shell and Flashback itself never count as games.
+- Well-known games are recognized directly.
+- Games installed through Steam, Epic, Riot, Xbox, Battle.net, GOG, EA or Ubisoft, or in a folder named `Games`, count as games because of where they're installed.
+- A program you gave a [[per-game profile|Per-Game-Profiles]] counts as a game under the profile's name.
+- Browsers, launchers, chat apps, the Windows shell and Flashback itself never count as games on their own.
 - Anything else is filed under **Desktop**.
 
-You can rename or refile recognized games with custom names, change the Desktop label, or turn recognition off. See [[Naming and Organization|Naming-and-Organization]]. If a game you play isn't recognized, send it through [[Getting Help|Getting-Help]] so it can be added.
+You can rename or refile recognized games with custom names, change the Desktop label, or turn recognition off. See [[Naming and Organization|Naming-and-Organization]]. If a game you play isn't recognized, give it a per-game profile, or send it through [[Getting Help|Getting-Help]] so it can be added.
 
 ## Performance in game
 

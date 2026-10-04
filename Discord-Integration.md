@@ -51,11 +51,12 @@ Discord limits how big an upload can be. Flashback can make a separate copy of a
 
 | Target | Limit |
 |---|---|
-| Discord Free | 10 MB |
-| Nitro Basic | 50 MB |
-| Discord Nitro | 500 MB |
+| Discord Free (default) | 20 MB |
+| Nitro Basic | 50 MB, which also fits servers at Boost Level 2 |
+| Boost Level 3 server | 100 MB |
+| Discord Nitro | 1 GB |
 
-Choose **Compress for Discord** from a clip's **...** menu in the Library, or use the **DISCORD COPY** section of the Editor to trim first and pick a format. The copy is named like `<clip name> - Discord 10 MB.mp4` and saved next to the original, which isn't changed. If the clip already fits, Flashback copies it at original quality instead of re-encoding. Full details on [[Editor and Montage|Editor-and-Montage]].
+Choose **Compress for Discord** from a clip's **...** menu in the Library, or use the **DISCORD COPY** section of the Editor to trim first and pick a format. The copy is named like `<clip name> - Discord 20 MB.mp4` and saved next to the original, which isn't changed. Copies aim about 2% under the limit, for example 19.6 MB for Discord Free. If the clip already fits with that margin, Flashback copies it at original quality instead of re-encoding; a clip just under the limit is re-encoded so it lands inside the margin. Full details on [[Editor and Montage|Editor-and-Montage]].
 
 Then drag the copy into Discord as usual.
 
