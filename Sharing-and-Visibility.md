@@ -2,6 +2,8 @@
 
 Every clip and screenshot you upload to Flashback Cloud has exactly one **visibility**, which decides who can open it. This page explains the four choices, how links work, what Discord shows, and how to take something back.
 
+> **Available now:** **Only me** and **Anyone with the link**, for any clip, at any time, in the app or at [flashbk.gg/account](https://flashbk.gg/account). **Friends** and **Public on my profile** appear once profiles and friends open.
+
 ## Who can see my clip
 
 | Visibility | Who can open it | Listed on your profile and friends' feeds | Discord preview |

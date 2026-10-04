@@ -1,6 +1,6 @@
 # Watching on the Web and Phone
 
-From Flashback 0.8 you can sign in at [flashbk.gg/account](https://flashbk.gg/account) on a phone or any browser to watch your Cloud clips, catch up on your friends' clips, change who can see things, and react. Uploads still come from Flashback on Windows.
+From Flashback 0.8 you can sign in at [flashbk.gg/account](https://flashbk.gg/account) on a phone or any browser to watch your Cloud clips, catch up on your friends' clips, change who can see things, and react. Uploads still come from Flashback on Windows. Your own clips and their visibility work today; friends' clips and reactions arrive when profiles and friends open.
 
 ## What you need
 

@@ -2,7 +2,7 @@
 
 Flashback Cloud is the optional, paid add-on that hosts the clips and screenshots you choose, so you can watch them anywhere, keep them to yourself, share them with friends, or send a link that previews in Discord. Everything else in Flashback stays free and works without an account.
 
-> **Is Cloud open?** Flashback Cloud opens from its server, separately from app releases, and new accounts and uploads may open in stages. The **Cloud** tab in Flashback 0.8.0 shows where things stand, and until Cloud is open your clips simply stay on your PC. The plans, prices and policies on [flashbk.gg](https://flashbk.gg/cloud) are the live, authoritative versions of what this page summarizes.
+> **What's open now:** Flashback Cloud is open. You can make an account, subscribe, upload, choose **Only me** or **Anyone with the link** for each clip, and sign in at [flashbk.gg/account](https://flashbk.gg/account). **Profiles and friends** (the Feed, Friends, the **Friends** and **Public on my profile** visibilities, reactions and collections) open later from the Cloud server, with no app update needed. The **Cloud** tab in Flashback 0.8.0 always shows what's open. The plans, prices and policies on [flashbk.gg](https://flashbk.gg/cloud) are the live, authoritative versions of what this page summarizes.
 
 ## What stays free, and what Cloud adds
 

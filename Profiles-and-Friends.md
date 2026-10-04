@@ -1,5 +1,7 @@
 # Profiles and Friends
 
+> **Not open yet.** Profiles and friends are built into 0.8.0 and open from the Cloud server later; no app update is needed. Until then the Cloud tab shows **My clips** and **Account**, and clips can be **Only me** or **Anyone with the link**. This page describes how they work once they open.
+
 Flashback 0.8 adds optional profiles, friends, a friends' feed, reactions, pinned clips, collections and search to Flashback Cloud. You choose whether to use any of it, and nothing about you is shown until you pick a @username.
 
 **Who can use it:** anyone with a Flashback Cloud account in **the United States, for now**. You don't need a plan; uploading is the only Cloud feature that does. Outside the US, your own clips, uploads, billing and links work exactly as before, and social pages say "Profiles and friends aren't available in your region yet."

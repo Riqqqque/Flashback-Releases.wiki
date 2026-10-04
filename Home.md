@@ -32,7 +32,7 @@ This repository hosts Flashback's official installers, their SHA-256 checksums a
 - **Profiles for any game or app**, with their own quality, replay length, audio and pointer, listed in Settings. See [[Per-Game Profiles|Per-Game-Profiles]].
 - **Name presets and folder layouts** with a live preview of the exact file name and folder. See [[Naming and Organization|Naming-and-Organization]].
 - **The Editor opens clips from your library**, and **Montage** joins 2 to 20 clips through the same picker, with per-clip sound, a music track, fades and optional crossfades. See [[Editor and Montage|Editor-and-Montage]].
-- **A redesigned Cloud tab** with Feed, My clips, Friends and Account, profile links at `flashbk.gg/<username>`, and account deletion you can undo for seven days. See [[Flashback Cloud|Flashback-Cloud]].
+- **A redesigned Cloud tab** with My clips and Account (Feed and Friends join when profiles and friends open), profile links at `flashbk.gg/<username>`, and account deletion you can undo for seven days. See [[Flashback Cloud|Flashback-Cloud]].
 - **A one-step installer** with a real install screen and no Visual C++ prompt, about 105 MB. See [[Installing and Updating|Installing-and-Updating]].
 - Plus keycap shortcut fields, a Ghost Mode switch in the tray, overlay changes without a buffer restart, Discord status settings that say plainly who sees your status and its **Get Flashback** link, and Flashback on .NET 10 with its own trimmed FFmpeg build.
 
@@ -78,7 +78,7 @@ These numbers describe one PC and one workload, measured on Flashback 0.6.22. To
 
 Flashback is free to download. Recording, screenshots, editing and your library never need an account or a payment.
 
-**Flashback Cloud** is an optional paid add-on, from US$2.99 a month plus tax. It hosts the clips and screenshots you choose to upload and gives each one a share link that plays in any browser. There is no free Cloud storage. Cloud opens from its server, separately from app releases, and the **Cloud** tab in Flashback 0.8.0 shows whether it's open. With 0.8.0, Cloud is built to offer:
+**Flashback Cloud** is an optional paid add-on, from US$2.99 a month plus tax. It hosts the clips and screenshots you choose to upload and gives each one a share link that plays in any browser. There is no free Cloud storage. Cloud is open now, with **Only me** and **Anyone with the link** visibility and web sign-in; profiles and friends open later from its server, and the **Cloud** tab in Flashback 0.8.0 shows what's open. With 0.8.0, Cloud is built to offer:
 
 - Per-clip visibility: Only me, Friends, Anyone with the link, or Public on my profile.
 - Profiles at `https://flashbk.gg/u/<username>` (or the short `flashbk.gg/<username>`), friends, and a feed of your friends' clips.
